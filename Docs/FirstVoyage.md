@@ -220,7 +220,8 @@ Commands actually run:
 - `g++ -std=c++20` hello-world: success.
 - Default `clang++ -std=c++20` hello-world: fail, `'iostream' file not found`.
 - `clang++ --gcc-install-dir=/usr/lib/gcc/x86_64-linux-gnu/13`: hello-world success; marine tests success.
-- `Tools/run_marine_tests.sh` with g++ 13.3.0: **47 checks, 0 failures**.
+- `Tools/run_marine_tests.sh` with g++ 13.3.0: **51 checks, 0 failures**.
+- Gerstner orbital velocity is the time derivative of the same displacement. A moving-wave finite-difference check covers that sign.
 - `ctest --test-dir build`: 1/1 passed.
 
 Marine measurements from that test run:

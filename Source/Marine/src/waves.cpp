@@ -50,10 +50,13 @@ RestSample evaluate_rest(const WaveDefinition& def, double rest_x, double rest_y
     sample.dy += qa * wave.dir_y * c;
     sample.height += wave.amplitude_m * s;
 
-    // Deep-water orbital velocity of a Gerstner particle.
-    sample.velocity.x += -qa * wave.dir_x * omega * s;
-    sample.velocity.y += -qa * wave.dir_y * omega * s;
-    sample.velocity.z += wave.amplitude_m * omega * c;
+    // Lagrangian particle velocity: d/dt of the Gerstner displacement.
+    // theta = k*(D·rest) - omega*t + phase, so d(theta)/dt = -omega.
+    // d/dt [qa * D * cos(theta)] = +qa * D * omega * sin(theta)
+    // d/dt [A * sin(theta)] = -A * omega * cos(theta)
+    sample.velocity.x += qa * wave.dir_x * omega * s;
+    sample.velocity.y += qa * wave.dir_y * omega * s;
+    sample.velocity.z += -wave.amplitude_m * omega * c;
 
     const double wa = k * wave.amplitude_m;
     sample.tangent_x.x += -wave.steepness * wa * wave.dir_x * wave.dir_x * s;

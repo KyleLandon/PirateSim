@@ -122,6 +122,29 @@ int main() {
   const WaterSample t1 = query_water(timed, 0.0, 0.0);
   check(std::fabs(t1.height_m - t0.height_m) > 1e-4, "wave height changes with synchronized time");
 
+  WaveDefinition orbit = gerstner;
+  orbit.time_s = 0.0;
+  const double orbit_rest_x = 1.25;
+  const double orbit_k = 2.0 * kPi / 8.0;
+  const double orbit_theta = orbit_k * orbit_rest_x;
+  const double orbit_world_x = orbit_rest_x + 0.6 * 0.5 * std::cos(orbit_theta);
+  const WaterSample orbit_now = query_water(orbit, orbit_world_x, 0.0);
+  const double dt = 1e-4;
+  orbit.time_s = dt;
+  // Finite-difference the same rest particle, then compare with query_water.
+  const double later_theta = orbit_k * orbit_rest_x - std::sqrt(kGravityMps2 * orbit_k) * dt;
+  const double later_world_x = orbit_rest_x + 0.6 * 0.5 * std::cos(later_theta);
+  const double later_height = 0.5 * std::sin(later_theta);
+  const WaterSample orbit_later = query_water(orbit, later_world_x, 0.0);
+  check_near(orbit_later.height_m, later_height, 1e-6, "later Gerstner height follows the particle");
+  check_near(orbit_now.velocity_mps.x, (later_world_x - orbit_world_x) / dt, 2e-3,
+             "Gerstner horizontal velocity matches particle motion");
+  check_near(orbit_now.velocity_mps.z, (later_height - expected_height) / dt, 2e-3,
+             "Gerstner vertical velocity matches particle motion");
+  check(orbit_now.velocity_mps.x * std::sin(orbit_theta) > 0.0 ||
+            std::fabs(std::sin(orbit_theta)) < 1e-12,
+        "horizontal orbital velocity follows wave propagation at this phase");
+
   const BoatDefinition defaults = default_gaff_sloop();
   check_near(defaults.loa_m, 8.0, 0.0, "default LOA 8 m");
   check_near(defaults.beam_m, 2.7, 0.0, "default beam 2.7 m");

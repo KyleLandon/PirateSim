@@ -1,0 +1,27 @@
+# Portable marine tests
+/build/
+/cmake-build-*/
+compile_commands.json
+*.o
+*.a
+marine_tests
+
+# Unreal Engine (when the editor is available)
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.VC.db
+*.opensdf
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Blender / OS
+*.blend1
+*.blend2
+.DS_Store
+*~

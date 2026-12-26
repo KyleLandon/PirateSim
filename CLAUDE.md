@@ -1,0 +1,26 @@
+# PirateSim
+
+Read `Docs/GameBible.md` before design work. Unreal Engine 5.9, C++ first, no binary assets yet.
+
+## Layout
+- `Source/Marine`: sailing physics. Plain C++, SI units, no Unreal types. Read `axes.hpp` before touching rotation.
+- `Source/PirateSim`: the game. `MarineConversions.h` is the only metre/centimetre boundary.
+- `Tests`: standalone sailing tests and the speed table tool.
+
+## Rules
+- A person decides what is fun. Scripts judge speed, crashes and correctness. Never claim a feel improvement yourself.
+- Stay in the current milestone in the Game Bible. No art or lighting passes until the greybox passes its playtest.
+- The server owns the ship. Clients send intent only. Test new gameplay with two players.
+- Physics and the visible ocean must sample the same waves.
+- Change one feel number at a time and record it in `Docs/Playtests.md`.
+- Sailing changes must pass the tests below. Never loosen a test to make a change pass; ask first.
+- One agent controls the Unreal editor at a time. Other agents write code in their own git worktree.
+- Send Unreal MCP calls one at a time, save before bulk edits, and check every result.
+- New classes, headers or UPROPERTY changes need a closed editor and a full build, not Live Coding.
+- Check 5.9 headers before using an API; most online examples are older.
+
+## Test
+```
+cmake -S . -B build && cmake --build build --config Release && ctest --test-dir build -C Release --output-on-failure
+```
+In the editor: Tools > Test Automation > `PirateSim`.

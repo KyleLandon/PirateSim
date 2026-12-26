@@ -1,0 +1,16 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Builds/
+build/
+.vs/
+.vscode/
+*.sln
+*.slnx
+*.xcodeproj
+*.xcworkspace
+.DS_Store
+*.blend1
+.mcp.json
+.claude/settings.local.json

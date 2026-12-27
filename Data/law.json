@@ -1,0 +1,22 @@
+{
+ "rule": "The Tide Office only knows what someone saw or proved. No witness and no evidence means no heat.",
+ "wanted": [
+  {"level": 1, "name": "Whispered about", "they_know": "A rough description", "response": "Watchmen look twice"},
+  {"level": 2, "name": "Wanted", "they_know": "Your face", "response": "Stopped on sight in the city"},
+  {"level": 3, "name": "Named", "they_know": "Your name and your crew", "response": "Posters go up and your papers are flagged"},
+  {"level": 4, "name": "Hunted", "they_know": "Your ship", "response": "Cutters search for you at sea"},
+  {"level": 5, "name": "Outlaw", "they_know": "Everything", "response": "A bounty anyone can collect, delivered alive"}
+ ],
+ "crimes": [
+  {"id": "no_permit", "name": "Salvaging without a permit", "heat": 1, "fine_silver": 40, "cell_minutes": 0},
+  {"id": "forged_papers", "name": "Carrying forged papers", "heat": 1, "fine_silver": 60, "cell_minutes": 2},
+  {"id": "banned_goods", "name": "Moving banned goods", "heat": 2, "fine_silver": 120, "cell_minutes": 4},
+  {"id": "fleeing", "name": "Refusing to stop", "heat": 1, "fine_silver": 80, "cell_minutes": 3},
+  {"id": "robbery", "name": "Robbing a ship", "heat": 3, "fine_silver": 250, "cell_minutes": 8},
+  {"id": "freeing_prisoner", "name": "Breaking someone out", "heat": 2, "fine_silver": 200, "cell_minutes": 8},
+  {"id": "taking_bribe", "name": "Officer taking a bribe", "heat": 2, "fine_silver": 200, "cell_minutes": 5}
+ ],
+ "ways_to_cool_off": ["Lie low until people forget, for levels 1 and 2", "Change your coat and hat, if nobody has your name", "Repaint and rename your ship at a smuggler's cove", "Pay the fine", "Serve the sentence", "Win your case in court", "Earn a pardon from the Governor"],
+ "limits": {"max_cell_minutes": 10, "ship_can_be_deleted": false, "impounded_ship_released_after_minutes": 30, "max_officers_per_three_others": 1},
+ "fairness": ["Every search, arrest and promotion is logged with a reason", "Crews can report abuse to the Court, which can suspend an officer", "Cells have work, visitors and a way out for a crew bold enough to try", "Computer-run patrols cover quiet hours, slower and easier to fool than people"]
+}

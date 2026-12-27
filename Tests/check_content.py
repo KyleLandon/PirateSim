@@ -22,5 +22,18 @@ bad += [f"{x}: no way to obtain it" for x in sorted(I - have)]
 used = {x for r in recipes for x in r["uses"]} | {x for q in quests for x in q["brings"]}
 bad += [f"{i['id']}: material nothing uses" for i in items if i["kind"] in ("material", "part") and i["id"] not in used]
 bad += [f"{j}: job makes, gathers and gives nothing" for j in sorted(J - {r["job"] for r in recipes} - {i["gathered_by"] for i in items} - {q["given_by"] for q in quests})]
-print("\n".join(bad) or f"OK: {len(jobs)} jobs, {len(items)} items, {len(recipes)} recipes, {len(quests)} quests")
+fac, law = (json.loads((D / f"{n}.json").read_text(encoding="utf-8")) for n in ("factions", "law"))
+g = fac["government"]
+for n, rows in (("rank", g["ranks"]), ("wanted", law["wanted"])):
+    if [r["level"] for r in rows] != list(range(1, len(rows) + 1)): bad.append(f"{n} levels are not 1..{len(rows)} in order")
+powers = [p for r in g["ranks"] for p in r["gains"]] + g["separate_from_the_ranks"]["powers"]
+if len(set(powers)) != len(powers): bad.append("a power is granted twice")
+seen = [r["name"] for r in g["ranks"]]
+for i, r in enumerate(g["ranks"]):
+    if r["chosen_by"] in seen[: i + 1]: bad.append(f"rank {r['name']}: chosen by a rank that is not above it")
+if len({c["id"] for c in law["crimes"]}) != len(law["crimes"]): bad.append("duplicate crime id")
+for c in law["crimes"]:
+    if not 1 <= c["heat"] <= len(law["wanted"]): bad.append(f"crime {c['id']}: heat out of range")
+    if c["cell_minutes"] > law["limits"]["max_cell_minutes"]: bad.append(f"crime {c['id']}: sentence over the limit")
+print("\n".join(bad) or f"OK: {len(jobs)} jobs, {len(items)} items, {len(recipes)} recipes, {len(quests)} quests, {len(g['ranks'])} ranks, {len(law['crimes'])} crimes")
 sys.exit(bool(bad))

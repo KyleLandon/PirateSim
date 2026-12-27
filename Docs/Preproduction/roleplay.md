@@ -30,10 +30,23 @@ Starter content is in `Data/` (jobs, items, recipes, quests). `python3 Tests/che
 - **Quests start stories, not checklists.** Good ones need another player or end in a choice others notice.
 - **Hosts can change the rules.** Jobs, items, recipes and quests are plain data files, not code.
 
+## Cops and robbers (Kyle, 26 Dec 2026)
+Kyle's words: "a cops and robber style system, where the Government is hunting the pirates. like Cops from GTA5. the Government can have its own hierarchy and roleplaying systems."
+
+**The conflict:** the sea uncovers wrecks and land. The Tide Office says all of it belongs to the state and sells permits. Crews who take it anyway are pirates. Both sides have a point, so good people can end up on either.
+
+- Data: `Data/factions.json` (branches, ranks, crew roles) and `Data/law.json` (wanted levels, crimes, limits).
+- **Heat needs a witness.** Officers know only what was seen or proved: a description, then a face, a name, a ship.
+- **The chase is the show.** Signal, run, hide in fog, get boarded, get searched. Cold blue-white lamps mean the law; amber means everyone else.
+- **Capture, not killing.** Fines, seized cargo, a short cell, an impounded ship. Never a deleted ship.
+- **Officers have a career:** rank, warrants, patrols, court, and the temptation of bribes.
+- **Guard against abuse:** separate Court, logged actions, a cap on officers, computer patrols in quiet hours.
+- Cannon fights and killing between players still wait for the PvP stage.
+
 ## Order of work
-1. **A working day (4 friends, one dock).** Reach a wreck, salvage iron, make nails and a repair kit at the bench, fix the ship, get paid. Passes when they start inventing their own roles unprompted.
+1. **The Run (4 friends, two ships, one cove, one dock).** Two smuggle a cargo home, two hunt them from a cutter. Fog, lamps, a chase, a boarding hook, a search. No cannons, no saving. Then swap sides. Passes when both sides want another go unprompted. The salvage and crafting day follows on the same dock.
 2. **A small lasting town (16).** Dedicated server, saved characters, distance voice, six jobs, admin tools for kicks, bans and logs.
-3. **Law and crime (32).** Harbour Watch, smuggling, cargo checks, fines and holding cells. Then PvP, with rules.
+3. **Law and crime (32).** Full Tide Office ranks, warrants, court, bounties and cells. Then PvP, with rules.
 4. **Other people's servers (32+).** Release server files so communities host their own rules.
 
 ## Known hard parts

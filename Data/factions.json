@@ -1,0 +1,32 @@
+{
+ "government": {
+  "id": "tide_office", "name": "The Tide Office",
+  "belief": "Everything the sea uncovers belongs to the state. Without order, crews would strip the seabed and starve the city.",
+  "how_you_know_them": "Dark navy coats, bone-white bands and cold blue-white lamps. Everyone else burns amber.",
+  "branches": [
+   {"id": "watch", "name": "Harbour Watch", "does": "Patrols the docks, takes reports and holds suspects"},
+   {"id": "customs", "name": "Customs", "does": "Checks papers and searches cargo"},
+   {"id": "patrol", "name": "Sea Patrol", "does": "Hunts and boards ships from fast cutters"},
+   {"id": "court", "name": "The Court", "does": "Issues warrants, hears cases and sets sentences"}
+  ],
+  "ranks": [
+   {"level": 1, "name": "Recruit", "gains": ["stop_and_question"], "chosen_by": "Anyone who signs on"},
+   {"level": 2, "name": "Watchman", "gains": ["search_with_cause", "arrest"], "chosen_by": "Sergeant"},
+   {"level": 3, "name": "Sergeant", "gains": ["lead_patrol", "promote_below"], "chosen_by": "Lieutenant"},
+   {"level": 4, "name": "Lieutenant", "gains": ["command_cutter", "request_warrant"], "chosen_by": "Commodore"},
+   {"level": 5, "name": "Commodore", "gains": ["post_bounty", "assign_ships", "suspend_officer"], "chosen_by": "Governor"},
+   {"level": 6, "name": "Governor", "gains": ["set_taxes", "ban_goods", "grant_pardon"], "chosen_by": "City vote, one month at a time"}
+  ],
+  "separate_from_the_ranks": {"name": "Magistrate", "powers": ["sign_warrant", "hear_case", "set_sentence"], "chosen_by": "City vote", "why": "Whoever arrests you never decides your sentence"}
+ },
+ "pirates": {
+  "how_it_works": "No single pirate army. Each crew writes its own articles, votes in its captain and can vote them out.",
+  "roles": [
+   {"name": "Captain", "does": "Commands in a chase or a raid", "chosen_by": "Crew vote"},
+   {"name": "Quartermaster", "does": "Splits the loot and can overrule the captain when there is no danger", "chosen_by": "Crew vote"},
+   {"name": "Bosun", "does": "Runs the deck and repairs", "chosen_by": "Captain"},
+   {"name": "Fence", "does": "Sells stolen goods ashore while looking respectable", "chosen_by": "Captain"},
+   {"name": "Hand", "does": "Sails, hauls and takes an equal share", "chosen_by": "Signs the articles"}
+  ]
+ }
+}

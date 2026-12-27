@@ -9,7 +9,7 @@ Read `Docs/GameBible.md` before design work. Unreal Engine 5.9, C++ first, no bi
 
 ## Rules
 - A person decides what is fun. Scripts judge speed, crashes and correctness. Never claim a feel improvement yourself.
-- Kyle put art style, world and UI first (Dec 2026). Do not add gameplay or final art until he has picked a style. Drafts live in `Docs/Preproduction/`.
+- Kyle put art style, world and UI first (Dec 2026). He picked **Salt and Timber** (direction `a`), with fog and storms as the norm and rare bright clear days. Lock one ship plan before modelling. Drafts live in `Docs/Preproduction/`.
 - The team's roles are in `.claude/agents/`. Makers never judge their own art; use `blind-critic`.
 - The server owns the ship. Clients send intent only. Test new gameplay with two players.
 - Physics and the visible ocean must sample the same waves.

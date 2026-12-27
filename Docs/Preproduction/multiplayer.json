@@ -1,0 +1,128 @@
+{
+  "one_line": "Meet your crew in a harbour city stranded by the falling sea, pick a voyage, sail into bad weather after something strange, and come home with proof, always in sight of the great whirlpool that is draining the world.",
+  "whirlpool": {
+    "name": "The Swallow",
+    "what_players_see_from_far": "On clear days, a pale pillar of spray turning slowly on the horizon, with every cloud leaning toward it. At sunset it glows; in storms, lightning circles it. The hole itself sits below the horizon, so you see its breath long before its mouth. When the wind drops you hear a low, steady roar. It is there from the first minute of play, in the same direction every time.",
+    "how_it_shapes_sailing": "Its pull is steady and the same for everyone. The current is faint near Hangmoor and stronger as you go, so sailing out is easy and getting home is the hard part. Wind bends in toward it. Three rings, read by eye: the Drift, where foam lines curve and loose wreckage slides one way; the Slope, where the sea visibly tilts and you sail across the pull to escape; the Lip, where the water turns smooth and black and no ship gets back alone.",
+    "what_is_unknown": "Where the water goes, and whether something opened the hole or was holding it shut. The game never explains this in a menu, book or speech. Crews find evidence that disagrees. Decide the true answer privately before building the ending.",
+    "how_it_grows": "It opened nine years ago, on the night the tide went out and did not come back, and the sea has dropped every month since. Small tides remain. Sometimes the Swallow slows and water surges back for a night, which is why people fear the sea's return. Each big update moves the rings outward, makes the pillar taller, lowers the sea and uncovers something new. Set by hand, never simulated.",
+    "endgame_role": "The far goal from day one and the final group challenge: Over the Lip. Two to four crews chain their ships together, hold the line across the Slope, and lower one ship to the Lip to see what the chain is fixed to. The others must haul her out before the Swallow quickens. Earlier voyages teach each skill. Any crew can sail toward it early and turn back, or lose the voyage learning why.",
+    "link_to_stillbreath_chain": "The tight chain from Stillbreath points straight at the Swallow. In The Long Pull it drags you that way, so waiting too long to cut loose carries you into the Drift and makes the trip home worse. Each recovered link is worn on one side, as if by nine years of pulling. The question it leaves: is the chain holding something down, or holding the hole open?",
+    "scope_warning": "The expensive part is a sloping, spinning sea, because the physics and the visible water must match. Now: only a distant pillar and a sound. Stage 1: a simple steady current. Stage 2: the Drift. The Slope and Lip wait for stage 3 and need a separate technical test first. Cut falling inside, a world below, and live draining water."
+  },
+  "city": {
+    "name": "Hangmoor",
+    "why_here": "Hangmoor was a busy port until the sea left it. Its old stone quay now sits 60 m up a cliff, with a ship still dangling from its mooring chains. The people followed the water down, building dock below dock across the bare seabed to today's waterline. The higher you climb, the older and emptier it gets. Its question: who still lights the lamp on the empty top quay?",
+    "places": [
+      {"place": "The Old Quay", "player_does": "Climb to the dead harbour at the top, read the day's weather, watch the Swallow's pillar, and puzzle over the lamp's clockwork.", "why_social": "Crews point at the same horizon and argue about what to chase. It is also the best place to watch other ships leave."},
+      {"place": "The Chart Loft", "player_does": "Pick a voyage from the wall, read its weather and dangers, and pin up the chart you drew on your last one.", "why_social": "The crew agrees on one voyage at one table. Later, other crews use the charts you pinned."},
+      {"place": "The Upturned Hull", "player_does": "Sit in a tavern built inside a capsized ship, find a missing crew member and hang a trophy from the beams.", "why_social": "The place built for meeting strangers. Trophies start the conversation."},
+      {"place": "The Cradle", "player_does": "See your ship propped up out of the water, walk around her hull, and choose which fittings to take.", "why_social": "Everyone can see the damage and the fittings, so the crew plans around the real ship and not a menu."},
+      {"place": "The Low Dock", "player_does": "Carry powder, rope and planks aboard, take your stations and cast off from today's waterline.", "why_social": "Every hand shortens loading, and the whole dock sees you leave and sees the state you return in."}
+    ],
+    "changes_over_time": "With each big update the sea drops, a new lowest dock is built, and last season's dock is left dry with its weed and barnacles. One new thing is uncovered below the city, and the Swallow's pillar stands taller. Changes are made by hand in updates."
+  },
+  "party": {
+    "size": "4 on one ship; 2 is enough to start",
+    "why_that_size": "Four jobs, four people, and a 24 m deck where everyone stays in shouting range. A group is easy to fill, each person is missed, and there is one crew size to balance. Bigger groups come later from more ships, not more people per ship.",
+    "jobs": [
+      "Helm: steers, holds the line and calls the turns; ashore, watches tide and weather",
+      "Sails: sets and trims canvas and controls speed; ashore, rigs ropes and climbs first",
+      "Guns: loads, fires, patches holes and works the bow hook; ashore, clears the way and stands guard",
+      "Lookout: climbs the mast, spots danger and draws the chart; ashore, reads clues and finds the way back",
+      "Jobs are places to stand, not classes. Anyone can swap at any moment, and hard moments force swaps"
+    ],
+    "when_fewer": "Every voyage is tuned for three pairs of hands. Alone you get two deckhands, two players get one, three get none, and a fourth friend is a real advantage. Deckhands follow short orders and are slower than a person. They never solve the puzzle or call the danger."
+  },
+  "voyage": {
+    "length_minutes": "30 to 45, plus up to 5 in the city. If it runs over 45, cut a step",
+    "steps": [
+      {"step": "Choose", "crew_does": "Read the weather and dangers at the Chart Loft and agree on one voyage."},
+      {"step": "Make ready", "crew_does": "Pick three ship fittings, load limited stores and settle who starts at which job."},
+      {"step": "Cast off", "crew_does": "Free the lines, set sail and work out of the harbour together."},
+      {"step": "Cross", "crew_does": "Find the way by wind, compass and lookout, through one spell of weather that matters."},
+      {"step": "Find the truth", "crew_does": "Reach the strange thing, go ashore or alongside, and learn how it works."},
+      {"step": "Climax", "crew_does": "Face the one big test of the voyage, using what they just learned."},
+      {"step": "Bring it home", "crew_does": "Nurse a damaged ship back against the Swallow's pull, hang the trophy, pin the chart and choose what to change next time."}
+    ]
+  },
+  "voyage_types": [
+    {
+      "name": "The Long Pull",
+      "goal": "Catch the great chain from Stillbreath where it breaks the surface, ride it, and recover a bronze link that hints at what holds the far end.",
+      "climax": "The raid-style voyage, in four phases. 1 Latch: sail beside the moving chain and hook on. 2 Drag: it tows you through shoals toward the Swallow; steer, ease sail and call rocks. 3 Snarl: it dives, the bow drops and the chain sweeps the deck; shift weight aft, patch, and clear the jam before the next pull. 4 Cut: in a rising storm, turn her across the pull so the marked link lifts clear, knock it free and cut loose before the Drift takes you. You only ever see chain, wake and water.",
+      "group_challenge": "Each phase makes two jobs depend on each other, and everyone changes station at least once. Warnings are physical: the chain hums before a pull, goes silent before a dive, and the water smooths before it surfaces. If it goes wrong, cut free, limp to shelter, repair with what is left, and try again, up to three times."
+    },
+    {
+      "name": "First Footing",
+      "goal": "The sea has just uncovered an island. Be first ashore, plant your crew's mark and draw its first chart.",
+      "climax": "A rival ship is racing you. Take the long safe channel or the short cut through fresh shoals, then land and reach the island's answer before they do.",
+      "group_challenge": "Pick a better line in the wind, sound the depth, and decide who stays with the ship. The rival is computer-run at first and real crews later; it stays a race, not a fight between players."
+    },
+    {
+      "name": "Lamps Out",
+      "goal": "Hunt a smuggler hiding in a fog bank, take back a stolen bell from a drowned town, and bring it home whole.",
+      "climax": "You both sail dark. Find them by sound, choose when to light the guns, then fire on the roll and board.",
+      "group_challenge": "Silence against speed: hauling, guns and pumps all make noise, so the crew agrees when to go loud."
+    },
+    {
+      "name": "Last Boat Off",
+      "goal": "The Swallow has slowed and the water is surging back for one night. Get the stranded people off Thirteen Bells before it drowns.",
+      "climax": "The mudflat floods cellar by cellar while a storm drives your ship toward the towers.",
+      "group_challenge": "Split up: two ashore following the bells, two holding the ship off the rocks. Ship's bell and lanterns are how the halves talk."
+    }
+  ],
+  "weather_as_gameplay": [
+    {"weather": "Fog", "changes_what_players_do": "Slow down, post someone at the bow, sound the depth, steer by compass, bells and the Swallow's roar, and stay quiet. You can hide in it too."},
+    {"weather": "Storm", "changes_what_players_do": "Shorten sail early, take big waves on the bow, tie down loose gear, and pump. Pushing on is faster but breaks things."},
+    {"weather": "Dead calm", "changes_what_players_do": "Sails hang useless while the current carries you toward the Swallow. Anchor if it is shallow, or tow her with the ship's boat. Sound carries, so everyone hears you."},
+    {"weather": "Brilliant clear day", "changes_what_players_do": "Climb and look: you see far islands, wrecks through the water and the whole pillar of the Swallow. Rivals see you just as easily. Keep it rare, about one voyage in five, so it feels like a gift."}
+  ],
+  "progression": {
+    "ship": [
+      "Every fitting opens a new option and costs something. Three fit at once, so crews build for the voyage",
+      "Storm canvas: keeps you moving in heavy wind, slow on a light day",
+      "Bow windlass: holds a harder pull in The Long Pull, but weighs the bow down in big waves",
+      "Shallow keel: crosses shoals others must go round, but slides sideways when sailing close to the wind"
+    ],
+    "sailor": [
+      "Real skill comes first: reading wind and current, timing the roll, knowing the warnings",
+      "Tools that add a way to do things: a longer sounding line, a climbing hook, a shuttered lantern",
+      "Your own chart book: what you have drawn stays drawn, and you can share it with a new crew"
+    ],
+    "cosmetic_and_trophies": [
+      "One physical trophy per voyage, seen on your ship by everyone at the dock",
+      "Honest wear: repaired planks, patched sails and storm scars stay visible until you choose to clean them up",
+      "A crew mark on your flag, chart and landing post, built from a fixed set of shapes"
+    ],
+    "never": [
+      "Never sell power, or anything that makes a ship faster or stronger",
+      "Never raise numbers that make old voyages pointless or stop friends sailing together",
+      "Never ask for daily chores or the same voyage twenty times for a random drop"
+    ]
+  },
+  "stages": [
+    {"stage": "1. One crew", "players": "2-4 friends, hosted on one player's machine", "what_exists": "One brigantine, a small private Low Dock, Stillbreath, then The Long Pull, with fog and storm. The Swallow is a far pillar, a roar and a steady current.", "prove_before_next": "Three of four groups choose to sail again unasked. Every player had a job that mattered. Holds 60 fps on the laptop with four players."},
+    {"stage": "2. Shared Hangmoor", "players": "Up to 16 in the city; each crew sails in its own private sea", "what_exists": "The five city places, all four voyages, the Drift ring, saved ships and trophies, and finding crew. Needs rented servers, accounts and reporting tools.", "prove_before_next": "Strangers form a crew in under five minutes and finish a voyage. At least a third sail together again. The monthly server cost is known and affordable."},
+    {"stage": "3. Crews meet at sea", "players": "2-4 crews, up to 16 people, in one stretch of sea", "what_exists": "First Footing against real crews, then Over the Lip at the Swallow. No combat between players.", "prove_before_next": "Four ships stay smooth and in step on ordinary home internet, including on the Slope. Crews tell stories about each other afterwards."},
+    {"stage": "4. A lasting sea", "players": "Hundreds online, still split into small shared seas; not one giant world", "what_exists": "Seasons where the sea drops and the Swallow grows for everyone, islands remember who landed first, and crews last between sessions.", "prove_before_next": "Do not begin until stage 3 has steady players and there is money and people to run it daily. Kyle plus agents cannot staff this alone, so treat it as a direction, not a promise."}
+  ],
+  "first_build": {
+    "what": "First Tug. In plain grey shapes, leave a simple jetty, find the ribs through fog by their hum, hook the chain and survive only the Drag, then cut loose and sail back. When the fog lifts, the Swallow's pillar stands far off where the chain points. It tests whether two people working one ship is fun. Build it after basic sailing feels good and the art style is chosen.",
+    "minutes": 15,
+    "players": "2, then the same build with 4",
+    "skip": "The city, guns, rivals, going ashore, fittings, saving, matchmaking, servers, deckhands, final art, the other three phases, and any current or whirlpool you can reach."
+  },
+  "playtest": {
+    "guess": "If the chain pulls the ship and no one can steer, ease sail and spot rocks at once, two friends will start calling things out to each other, and will want another try after failing.",
+    "watch_for": [
+      "Do they start talking and swapping jobs within the first minute of the Drag, without being told?",
+      "After failing, can each player say what went wrong, and do they ask to go again?",
+      "When the fog lifts, does someone point at the pillar and ask what it is or whether they can go there?"
+    ]
+  },
+  "open_questions": [
+    "Should crews ever be able to attack each other? I suggest no: race and work together. Fighting needs far more balancing, cheat protection and policing.",
+    "When a voyage fails, what is lost? I suggest that voyage's finds and some repair time, never the ship, its fittings or old trophies."
+  ]
+}

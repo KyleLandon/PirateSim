@@ -2,9 +2,11 @@
 
 **Feeling (Kyle, Dec 2026):** sailing around and having adventures with a crew, more realistic than the cartoonish pirate games. The world, characters and names are fully original.
 
-**Pitch (draft, awaiting Kyle's OK):** The sea is draining away, and you and your crew sail a ship you love to islands no one has ever walked on, before the water comes back.
+**Pitch:** A giant whirlpool is swallowing the sea, and you and your crew sail a ship you love to islands no one has ever walked on, before the water comes back.
 
-Art style, world and UI are being decided before more goes into the game. See `Docs/Preproduction/`.
+**Look (Kyle's pick, 26 Dec 2026):** Salt and Timber. Realistic, weathered, true proportions. Fog and storms are the everyday mood; clear days break through in bright blue. Details in `Docs/Preproduction/directions.json`, direction `a`.
+
+**Structure (Kyle, 26 Dec 2026):** multiplayer. Players gather in a main city, group up and sail out on adventures together. It may grow towards an MMO later. Plan in `Docs/Preproduction/multiplayer.json`.
 
 ## The loop
 Spot a sail, use the wind to catch it, fight, board, split the loot, slip home, refit. Then go after something bigger.
@@ -19,11 +21,10 @@ Spot a sail, use the wind to catch it, fight, board, split the loot, slip home, 
 - First person throughout.
 - One ship, done well: a 24 m two-masted brigantine with a big spoked wheel on a raised stern deck. It replaces the 8 m test sloop.
 - Real sailing rules, with a crew that covers the fiddly parts. Automatic sail trim is on until you take over.
-- Built so co-op works from the start: the host's machine owns the ship.
+- Co-op first, not solo with an AI crew. The host's machine owns the ship for now.
+- The world is invented, not the historical Caribbean. The sea is draining into a giant whirlpool.
 
 ## Still open (Kyle decides)
-- Solo with an AI crew first, or co-op first?
-- Real Caribbean around 1715, or an invented sea?
 - How harsh is losing: lose the ship, the cargo, or just time?
 
 ## Milestones
@@ -36,7 +37,7 @@ Spot a sail, use the wind to catch it, fight, board, split the loot, slip home, 
 | 5 | Vertical slice | One island, one port, one enemy, real art and sound | Strangers finish it and ask what is next |
 
 ## Not now
-Open world, ship classes, crafting, factions, multiplayer servers, character customisation, story.
+MMO servers, open world, ship classes, crafting, factions, character customisation. The city and the whirlpool are designed now but built after one voyage is fun with friends.
 
 ## Limits
 - 60 fps on the Alienware laptop, not just the 5090.

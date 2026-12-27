@@ -1,6 +1,10 @@
 # PirateSim game bible
 
-**Pitch:** A realistic first-person pirate sim where you and your crew actually sail the ship, read the wind, and use both to catch richer ships.
+**Feeling (Kyle, Dec 2026):** sailing around and having adventures with a crew, more realistic than the cartoonish pirate games. The world, characters and names are fully original.
+
+**Pitch (draft, awaiting Kyle's OK):** The sea is draining away, and you and your crew sail a ship you love to islands no one has ever walked on, before the water comes back.
+
+Art style, world and UI are being decided before more goes into the game. See `Docs/Preproduction/`.
 
 ## The loop
 Spot a sail, use the wind to catch it, fight, board, split the loot, slip home, refit. Then go after something bigger.
@@ -13,7 +17,7 @@ Spot a sail, use the wind to catch it, fight, board, split the loot, slip home, 
 
 ## Decided
 - First person throughout.
-- Small ship first: an 8 m gaff sloop, small enough for one player and better with friends.
+- One ship, done well: a 24 m two-masted brigantine with a big spoked wheel on a raised stern deck. It replaces the 8 m test sloop.
 - Real sailing rules, with a crew that covers the fiddly parts. Automatic sail trim is on until you take over.
 - Built so co-op works from the start: the host's machine owns the ship.
 

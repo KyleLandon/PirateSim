@@ -1,0 +1,71 @@
+{
+  "pitch": "The sea is draining away, and you and your crew sail a ship you love to islands no one has ever walked on, before the water comes back.",
+  "pillars": [
+    {"name": "The ship is home", "player_does": "Haul lines, turn the big wheel, light lanterns, patch holes, and hang what you found on the cabin wall.", "never": "Never treat the ship as a menu or a fast-travel button."},
+    {"name": "The horizon asks a question", "player_does": "Spot a strange shape, argue about what it is, then sail over and find out.", "never": "Never put a marker on something the eye could find by itself."},
+    {"name": "Wind and water are real", "player_does": "Read flags, wave tops and sail shape to pick the fast line, the safe channel and the winning broadside.", "never": "Never cheat the wind to help or punish the player."},
+    {"name": "Answers are ashore", "player_does": "Leave the ship, climb, crawl and look closely until the island makes sense.", "never": "Never pad an island with chests, fetch chores or rooms that hold no secret."}
+  ],
+  "loop": [
+    "Spot a strange shape from the masthead",
+    "Read the wind and set a course",
+    "Sail there, working the ship through whatever the sea throws at you",
+    "Find a safe way in and drop anchor",
+    "Go ashore and answer the island's question",
+    "Get away with what you found, fighting if a rival wants it",
+    "Fit it to the ship or hang it in the cabin, then follow the next lead"
+  ],
+  "world_hook": "Nine years ago the tide went out and never came back in. Every month the sea sinks lower and uncovers new islands: old seabed, drowned towns, the bones of things that lived too deep to be seen. Charts go stale in weeks, so whoever sails there first learns what the sea was hiding, and everyone knows the water could return.",
+  "title_ideas": ["The Long Ebb", "Low Water", "Where the Sea Was", "Nine Years Out", "Before the Tide Returns"],
+  "crew": [
+    {"role": "Helm", "does_aboard": "Steers from the stern deck, feels the ship lean, and calls the turns.", "does_ashore": "Reads tide and weather, and decides when it is time to run for the ship."},
+    {"role": "Sails", "does_aboard": "Hauls lines, sets and trims canvas, and frees whatever jams.", "does_ashore": "Rigs ropes, climbs first and gets everyone else up or across."},
+    {"role": "Guns", "does_aboard": "Loads, aims and fires the cannons on the roll, then patches holes.", "does_ashore": "Carries powder, clears blocked ways and stands guard."},
+    {"role": "Lookout", "does_aboard": "Climbs the mast, spots shapes, shoals and sails, and draws the chart by hand.", "does_ashore": "Sketches clues, matches marks and finds the way back."}
+  ],
+  "crew_solo_note": "Roles are jobs, not classes; anyone can swap any time. Alone, you steer and call short orders while two deckhands work sails and guns, slower than a friend would. You can take over any job.",
+  "islands": [
+    {"name": "Stillbreath", "silhouette": "Landmark. Ten pale ribs, 70 m tall, arch over a lagoon, one snapped short. Lamplit houses and rope bridges hang between them.", "question": "Why have the ribs started to hum?", "answer": "The creature wore a bronze collar. Its chain runs out to sea, still tight, and something at the far end is pulling.", "activity": "Steer between the ribs, then climb the bridges to follow the hum to its source."},
+    {"name": "Hangmoor", "silhouette": "A flat-topped cliff with a harbour stranded 60 m up: a lighthouse, cranes, and one ship dangling by its mooring chains.", "question": "Who still lights the lamp in an empty port?", "answer": "No one. A weight-driven clock lights it, built by people who had seen the sea leave once before.", "activity": "Climb the hanging ship and old cranes, then work out what the clock is counting."},
+    {"name": "Thirteen Bells", "silhouette": "A low mudflat bristling with leaning bell towers, all tilted the same way like grass in wind.", "question": "Why do the bells ring when there is no wind?", "answer": "The tide pushes trapped air up through joined cellars. The one silent bell marks a cellar sealed from inside.", "activity": "Follow the ringing through flooding cellars and get out before the tide fills them."},
+    {"name": "Mastwood", "silhouette": "A forest of dead giant kelp, black and bare, that looks like a hundred ships at anchor.", "question": "Why is one of the masts flying a flag?", "answer": "It is a real mast. A ship was caught in the kelp as the sea fell, and her crew live in the treetops.", "activity": "Climb to the stranded ship, meet her crew, and bring down a spar to improve your own ship."}
+  ],
+  "first_adventure": {
+    "title": "The Humming Ribs",
+    "minutes": 30,
+    "beats": [
+      {"beat": "Dawn aboard", "player_does": "Wake in the cabin, walk the deck, raise the anchor. A low hum comes over the water.", "teaches": "Moving, using things by hand, and that this ship is yours."},
+      {"beat": "Catch the wind", "player_does": "Drop the sails, take the wheel and steer for ten pale curves 1.5 km away.", "teaches": "Steering, wind direction and sail trim."},
+      {"beat": "Thread the ribs", "player_does": "Slow down, line up with the lamplit gap, pass under the bones and anchor in the lagoon.", "teaches": "Planning turns early, reading shallows, stopping a heavy ship."},
+      {"beat": "The sleepless town", "player_does": "Row ashore and talk to people the hum keeps awake. Each points to where it sounds loudest.", "teaches": "Finding your way by sound, landmarks and what people say."},
+      {"beat": "Climb the broken rib", "player_does": "Cross rope bridges, climb a worn groove, and find a bronze collar as wide as your ship.", "teaches": "Climbing, and looking closely at the world for clues."},
+      {"beat": "Free the chain", "player_does": "Knock out the wedge jamming the collar. The chain leaps from the sea, tight, pointing past the horizon.", "teaches": "Islands have real answers, and answers lead somewhere."},
+      {"beat": "Fight your way out", "player_does": "A rival cutter blocks the gap. Take the upwind side, fire on the roll, and break past.", "teaches": "Loading, timing shots, and using wind as a weapon."},
+      {"beat": "Follow the line", "player_does": "Hang a broken collar link in the cabin, mark the chain's direction on your chart, and choose when to go.", "teaches": "The ship remembers your adventures, and the next one is your choice."}
+    ],
+    "payoff": "The hum stops and the town sleeps. Then, out at sea, the chain gives one slow tug."
+  },
+  "moments_ui_must_serve": [
+    {"moment": "Walking the deck", "player_needs_to_know": ["What can I use here?", "Is the ship all right?", "Where is my crew and what needs doing?"], "world_shows_it_by": ["Worn wood and bright rope on anything you can grab", "Water sloshing below, torn canvas, splintered planks", "Crew at their stations calling out jobs"]},
+    {"moment": "At the wheel", "player_needs_to_know": ["Where is the wind coming from?", "Are the sails set well?", "Which way am I heading, and is the rudder straight?"], "world_shows_it_by": ["Masthead pennant, wave tops and wind sound", "Sails flapping when wrong, full and quiet when right", "Compass beside the wheel, one rope-wrapped spoke marking centre"]},
+    {"moment": "In a fight", "player_needs_to_know": ["Which guns are ready?", "Will this shot hit?", "How badly are we and they hurt?"], "world_shows_it_by": ["Gun run out and slow match glowing when loaded", "Deck roll, barrel angle and the last shot's splash", "Visible holes, leaning hulls, fallen rigging, shouts from below"]},
+    {"moment": "Ashore exploring", "player_needs_to_know": ["Where is the ship?", "Where might the answer be?", "How long until the tide or weather turns?"], "world_shows_it_by": ["Your lit stern lanterns and tall masts above the shoreline", "Sound, light, worn paths and one odd shape that does not fit", "Water creeping up marked posts, darkening sky, the ship's bell"]}
+  ],
+  "cut_for_now": [
+    "Open world: build Stillbreath and the water around it first; the other three islands stay on paper",
+    "More player ships: one brigantine, done well",
+    "Crafting, survival meters and hunger",
+    "Factions, reputation and trading prices",
+    "Player-versus-player and public servers",
+    "Living giant creatures on screen: bones, sounds and a tug on a chain only"
+  ],
+  "playtest": {
+    "guess": "If the ribs show on the horizon and hum, new players will steer there without being told, then ask what is pulling the chain.",
+    "watch_for": ["Do they turn toward the ribs within two minutes, with no marker?", "Do they say their own theory about the hum out loud before reaching the collar?", "After the tug, do they ask to follow the chain or put the game down?"]
+  },
+  "open_questions": [
+    "How strange can it get: only bones and ruins with believable causes, or living giants later? I suggest believable causes for now.",
+    "Playing alone, do you want two deckhands taking your orders, or a ship you work entirely yourself? I suggest deckhands.",
+    "If you sink, what do you lose: the ship, what you were carrying, or just time? I suggest what you were carrying."
+  ]
+}

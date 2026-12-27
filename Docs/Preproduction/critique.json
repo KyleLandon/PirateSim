@@ -1,0 +1,125 @@
+{
+  "families": [
+    {
+      "images": [
+        1,
+        5,
+        7
+      ],
+      "first_read": "Sunny, believable tropical sailing: a holiday-bright real ship heading for adventure.",
+      "fit": 9,
+      "buildable": 6,
+      "gap": "Identity. Ship and helm are handsome but generic; only the rib island is memorable. The jungle, clear shallows and dense town in 5 are also the heaviest scene to build and run.",
+      "resembles": "Assassin's Creed IV: Black Flag, strongly, in palette and ship. A little Pirates of the Caribbean."
+    },
+    {
+      "images": [
+        2,
+        4,
+        9
+      ],
+      "first_read": "Cold, grim, historical survival voyage.",
+      "fit": 6,
+      "buildable": 7,
+      "gap": "No joy. Grey-brown everywhere says hardship, not sailing around having adventures.",
+      "resembles": "Skull and Bones and Master and Commander; image 2 leans towards God of War's Norse look."
+    },
+    {
+      "images": [
+        3,
+        6,
+        8
+      ],
+      "first_read": "Painted storybook pirate fantasy at sunset.",
+      "fit": 4,
+      "buildable": 6,
+      "gap": "It is stylised, the opposite of the requested realism, and the look depends on painted light at one time of day.",
+      "resembles": "Sea of Thieves, bluntly: crooked purple shacks, lanterns, green glow, chunky ship. Exactly the game the owner wants to be more realistic than."
+    }
+  ],
+  "winner_images": [
+    1,
+    5,
+    7
+  ],
+  "why": "Only family that is both realistic and inviting. Image 7 is the clearest helm view: big wheel, readable deck, working sails and an island to steer for. Buildable only if the island in 5 is cut to a few reused ribs, a modular hut kit and sparse foliage.",
+  "steal": "From image 8: one glowing harbour mouth under the ribs as a long-range destination beacon. Take the idea, rendered realistically, not the purple, the crooked shacks or the painted style.",
+  "do_not_copy": [
+    {
+      "image": 1,
+      "error": "Wheel sits on the main deck close to the mainmast, not on the raised aft deck shown in 7. Use 7's position."
+    },
+    {
+      "image": 1,
+      "error": "No visible gunports or cannon, though 7 shows a row of deck guns. Settle one armament layout."
+    },
+    {
+      "image": 1,
+      "error": "Shroud lower ends are bunched into thick rods like stacked oars. Model separate shrouds, deadeyes and lanyards. Same fault in 6 and 9."
+    },
+    {
+      "image": 2,
+      "error": "Bowsprit of the distant ship rises steeply from one side of the bow instead of the centreline."
+    },
+    {
+      "image": 2,
+      "error": "Front ribs end in knobbly limb-bone joints that almost touch in mid-air. Ribs should taper to free ends or meet a breastbone."
+    },
+    {
+      "image": 3,
+      "error": "Pedestal and hub block stand on the helmsman's side of the wheel, where the player needs to stand. Spokes are also unevenly spaced."
+    },
+    {
+      "image": 3,
+      "error": "Large pink sail has no boom or yard in view, while the forward sails are cream; 6 has all-pink sails and a boom."
+    },
+    {
+      "image": 4,
+      "error": "Bowsprit grows out of the port rail well left of the foremast. It must sit on the centreline."
+    },
+    {
+      "image": 4,
+      "error": "Mainsail hangs from a spar with no boom below, but 9 shows a boom. Pick one rig."
+    },
+    {
+      "image": 5,
+      "error": "Harbour ship has mostly fore-and-aft sails and a dark hull, not the square-rigged golden ship in 1. Its sails are also set while it appears to be lying still."
+    },
+    {
+      "image": 5,
+      "error": "Rib thickness and spacing vary wildly, with no single skeleton behind them. Lay out one spine and one graded rib set."
+    },
+    {
+      "image": 6,
+      "error": "Yards slope far more steeply than the masts lean, so they do not look square to the masts. Level them to the mast, then brace."
+    },
+    {
+      "image": 6,
+      "error": "Large lit lantern hangs beneath the bowsprit among the headsail rigging, where it would swing into lines and spray. Repeated in 8."
+    },
+    {
+      "image": 7,
+      "error": "Boom ends in mid-air with the sail foot floating well above it. Attach tack and clew to the boom and run a sheet to the deck."
+    },
+    {
+      "image": 7,
+      "error": "Shrouds at upper left belong to no visible mast and imply a third mast behind the helm. The ship in 1 has two."
+    },
+    {
+      "image": 7,
+      "error": "Bowsprit appears left of the foremast instead of in line with the keel."
+    },
+    {
+      "image": 8,
+      "error": "Ship is a stubby toy with a thin aft mast and a much shorter hull than 6. Do not take scale or proportions from it."
+    },
+    {
+      "image": 8,
+      "error": "Huge cliff overhang has no visible support, and the shacks lean and stack without believable structure."
+    },
+    {
+      "image": 9,
+      "error": "The two headsails run into each other, with corners meeting mid-sail. Give each its own stay, tack and sheet."
+    }
+  ]
+}

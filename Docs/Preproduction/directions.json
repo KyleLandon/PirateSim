@@ -1,0 +1,209 @@
+{
+  "directions": [
+    {
+      "id": "a",
+      "name": "Salt and Timber",
+      "one_line": "A hard, real voyage: cold spray, working ropes, and something impossible rising out of the haze.",
+      "where_it_sits": "The most realistic of the three: true proportions and natural light, with only the islands and creatures allowed to be fantastic.",
+      "shapes": "Ship and props keep true working proportions: slim spars, long low hull, dense rigging, nothing enlarged for effect. Islands are broken, eroded and asymmetrical, so their one impossible landmark shocks by contrast.",
+      "light_and_colour": "Low sun through moving cloud and sea haze, with soft shadows, a silver sea and exposure that behaves like a camera. Colour stays muted and close in value; lantern amber and one faded red are the only warm accents.",
+      "palette": [
+        {
+          "name": "Slate sea",
+          "hex": "#33474F",
+          "use": "Deep water and storm cloud undersides"
+        },
+        {
+          "name": "Haze silver",
+          "hex": "#AEB8B8",
+          "use": "Horizon, sky and distant islands"
+        },
+        {
+          "name": "Tarred oak",
+          "hex": "#3A2E26",
+          "use": "Hull, rigging and wet timber"
+        },
+        {
+          "name": "Worn deck",
+          "hex": "#8B7B66",
+          "use": "Deck planks, crates and dry rope"
+        },
+        {
+          "name": "Raw canvas",
+          "hex": "#C9BFA8",
+          "use": "Sails and old bone"
+        },
+        {
+          "name": "Lantern amber",
+          "hex": "#D18A3C",
+          "use": "Lanterns, windows and low sun only"
+        }
+      ],
+      "materials": [
+        {
+          "name": "Timber",
+          "rule": "Non-metal; roughness 0.65-0.9 dry, 0.2-0.4 wet; fine grain, caulked seams and nail heads in the normal map; wear pales the timber where feet and hands go, with salt bloom near the rails."
+        },
+        {
+          "name": "Sailcloth",
+          "rule": "Non-metal; roughness 0.8-0.95; visible weave close up and stitched panel seams; stains gather at reef points and lower edges, with a few honest patches per sail."
+        },
+        {
+          "name": "Iron and brass",
+          "rule": "Metalness 1 on bare metal, 0 on rust; iron roughness 0.45-0.75, brass 0.3-0.55; pitting in the normal map; polish only where hands touch, rust runs only below fixings."
+        },
+        {
+          "name": "Rock and bone",
+          "rule": "Non-metal; roughness 0.75-0.95 dry, 0.25-0.45 in the tide band; layered cracks and pores; weed and dark staining always stop at a level waterline."
+        }
+      ],
+      "ship_notes": "A slim, hard-used 24 m brigantine with period-correct rigging and a wheel about 1.5 m across. Beauty comes from repairs, stains and rope detail, so every fitting must look as if it works.",
+      "ocean_notes": "Dark, heavy swell with broken reflections, fine wind ripples and foam that appears only where waves break or the hull cuts them. Water colour comes mostly from the sky, so weather changes the whole mood.",
+      "build_cost": "high",
+      "build_reason": "Realism exposes every weak texture and stiff rope, and with no scanned library a tiny team risks looking cheap, while dense rigging, haze and wet surfaces strain the 2070 laptop.",
+      "prompts": {
+        "wheel": "Photorealistic in-game screenshot, 16:9, first-person standing height behind a big spoked wooden ship's wheel on the raised stern deck of a two-masted brigantine under sail. Look forward along the whole ship: worn main deck, small cannons, gaff sail on the mainmast, square sails on the foremast, bowsprit. A strange jagged island rises in haze on the horizon. Low sun through broken cloud, soft shadows, muted slate, silver and tarred brown palette, one amber lantern. Damp oak grain, frayed hemp rope, stained canvas weave, pitted iron, hand-polished brass. True historical proportions, natural camera exposure. No text, logos or interface.",
+        "ship": "Photorealistic in-game screenshot, 16:9, three-quarter bow view of a slim two-masted brigantine at sea, the whole ship visible from bowsprit to raised stern. Wind-filled square sails on the foremast, triangular headsails, gaff sail on the mainmast, hull heeling, bow throwing fine spray. Heavy slate-grey swell with wind ripples and broken foam. Low sun through moving cloud, sea haze, soft shadows, muted silver, brown and raw canvas palette with one faded red pennant. Tarred oak planks, salt stains, patched sailcloth, dense hemp rigging, rust below iron fittings. True historical proportions. No text, logos or interface.",
+        "island": "Photorealistic in-game screenshot, 16:9, approaching by sea an eroded island whose landmark is the ribcage of a colossal ancient sea creature arching over a sheltered lagoon. A small weathered timber settlement is built among the ribs, with ladders, jetties and a few amber windows. A two-masted brigantine lies at anchor beneath, tiny for scale. Overcast light with one low shaft of sun, drifting haze, muted slate, silver and bone palette. Porous cracked bone, dark wet tide line, hanging weed, damp rock, tarred wood, choppy grey-green water. Natural, believable erosion. No text, logos or interface."
+      }
+    },
+    {
+      "id": "b",
+      "name": "Bright Horizon",
+      "one_line": "The best sailing day of your life: huge sky, bold ship, and a wonder worth steering toward.",
+      "where_it_sits": "The middle: materials, water and sailing look real, while proportions, colour and islands are pushed to feel larger than life.",
+      "shapes": "Big, simple curves first, with key ship parts such as the wheel, stern, lanterns and mast tops enlarged 15-25 percent and small clutter cut back. Every island has one sweeping landmark that reads as a silhouette from a kilometre away.",
+      "light_and_colour": "High, clear trade-wind sun with crisp shadows, towering white cloud and blue light bouncing into the shade. Turquoise and deep blue set off honey timber, cream sails and a strong red reserved for things the crew should notice.",
+      "palette": [
+        {
+          "name": "Deep blue",
+          "hex": "#0F4C75",
+          "use": "Open water and shaded sky"
+        },
+        {
+          "name": "Lagoon turquoise",
+          "hex": "#24A6A4",
+          "use": "Shallows and light through wave crests"
+        },
+        {
+          "name": "Cloud cream",
+          "hex": "#F3EAD3",
+          "use": "Sails, cloud tops and bone"
+        },
+        {
+          "name": "Honey oak",
+          "hex": "#A8683A",
+          "use": "Decks, wheel and masts"
+        },
+        {
+          "name": "Signal red",
+          "hex": "#C23B2E",
+          "use": "Pennants, trim and points of interest"
+        },
+        {
+          "name": "Lantern gold",
+          "hex": "#F0B24A",
+          "use": "Brass, lanterns and treasure"
+        }
+      ],
+      "materials": [
+        {
+          "name": "Timber",
+          "rule": "Non-metal; roughness 0.5-0.75 dry, 0.2-0.35 wet; wide planks and broad grain, fine scratches left out; edges are softly rounded and paler, with wear on hand and foot routes only."
+        },
+        {
+          "name": "Sailcloth",
+          "rule": "Non-metal; roughness 0.75-0.9; bold panel seams with a faint weave and warm light showing through; at most two large patches per sail and no all-over dirt."
+        },
+        {
+          "name": "Iron and brass",
+          "rule": "Metalness 1 on bare metal, 0 on paint and rust; iron roughness 0.4-0.6, brass 0.2-0.4; light hammering in the normal map; chunky rounded edges with bright worn rims, and rust under 10 percent of the surface."
+        },
+        {
+          "name": "Rock and bone",
+          "rule": "Non-metal; roughness 0.7-0.9 dry, 0.25-0.4 at the waterline; large carved planes with one layer of medium cracks; sun-bleached tops, mossy shade and a clean dark tide band."
+        }
+      ],
+      "ship_notes": "A real, sailable brigantine layout with a fuller bow, taller stern, thicker spars and a commanding wheel about 1.8 m across. Rigging is thinned to the ropes a player can use or read, and red trim marks the ship from far away.",
+      "ocean_notes": "Clear deep blue swell with turquoise light in the crests, clean foam lines and a bold wake that shows speed and turning. Wave shapes stay physically believable, while colour shifts strongly from deep water to shallows so players can read danger.",
+      "build_cost": "medium",
+      "build_reason": "Fewer, larger details suit scripted models and the 2070 laptop, but the main risk is drifting into a generic look unless proportions and colour rules are enforced on every asset.",
+      "prompts": {
+        "wheel": "Heightened-realism in-game screenshot, 16:9, first-person standing height behind a big, chunky spoked wooden ship's wheel on the raised stern deck of a two-masted brigantine under sail. Look forward along the whole ship: broad main deck, small cannons, gaff sail on the mainmast, square sails on the foremast, bowsprit. A strange island with one huge sweeping silhouette waits on the horizon. High clear sun, crisp shadows, towering white clouds, deep blue, turquoise, honey oak, cream and signal red palette. Wide oak planks, sunlit canvas, rounded worn brass, thick rope. Realistic materials, slightly enlarged proportions. No text, logos or interface.",
+        "ship": "Heightened-realism in-game screenshot, 16:9, three-quarter bow view of a bold two-masted brigantine at sea, the whole ship visible from bowsprit to tall raised stern. Full, wind-filled square sails on the foremast, triangular headsails, gaff sail on the mainmast, hull heeling, bow bursting through a wave with bright spray. Deep blue swell with turquoise light in the crests and clean foam lines. High clear sun, crisp shadows, towering white clouds, honey oak, cream and signal red palette. Wide planks, sunlit sailcloth, thick rope, polished brass lanterns. Realistic materials, full curved hull, slightly enlarged fittings. No text, logos or interface.",
+        "island": "Heightened-realism in-game screenshot, 16:9, approaching by sea a lush island whose landmark is the ribcage of a colossal ancient sea creature, its sweeping ribs arching over a turquoise lagoon. A small, lively timber settlement is built among the ribs, with rope bridges, cream awnings and red pennants. A two-masted brigantine lies at anchor beneath, tiny for scale. High clear sun, crisp shadows, towering white clouds, deep blue, turquoise, bone cream and green palette. Sun-bleached bone with broad cracks, mossy shade, honey timber, clear shallow water over pale sand. Realistic materials, bold simple silhouette. No text, logos or interface."
+      }
+    },
+    {
+      "id": "c",
+      "name": "Painted Tides",
+      "one_line": "Sailing through a living adventure painting, where every sunset, wave and island is a bold, strange invitation.",
+      "where_it_sits": "The most stylised: ship layout, weight and wave motion stay believable, but surfaces, shadows and skies look painted by hand.",
+      "shapes": "Strong tapering wedges and hooked curves, with crooked spars, a swept-up stern and proportions pushed 30-40 percent. Detail is grouped into a few large painted patches, and islands lean, coil or claw at the sky.",
+      "light_and_colour": "Long dawn and dusk light falls in clear bands of light and shade, with violet or teal shadows instead of grey. Each region owns a two-colour sky, so players can tell where they are by colour alone.",
+      "palette": [
+        {
+          "name": "Ink indigo",
+          "hex": "#252A52",
+          "use": "Deep shade, night sea and outlines of distance"
+        },
+        {
+          "name": "Sea jade",
+          "hex": "#1F8A7D",
+          "use": "Lit faces of waves"
+        },
+        {
+          "name": "Coral sky",
+          "hex": "#F0785A",
+          "use": "Sunset bands and lit cloud"
+        },
+        {
+          "name": "Pale gold",
+          "hex": "#FFD98A",
+          "use": "Sun edges, foam highlights and lanterns"
+        },
+        {
+          "name": "Plum timber",
+          "hex": "#6B3A45",
+          "use": "Hull and timber shadow side"
+        },
+        {
+          "name": "Shell pink",
+          "hex": "#F2D3C4",
+          "use": "Sails and bone"
+        }
+      ],
+      "materials": [
+        {
+          "name": "Timber",
+          "rule": "Non-metal; roughness 0.6-0.85, wet 0.3-0.45; brushed colour patches replace fine grain and only plank gaps enter the normal map; wear is a pale painted edge stroke, never random scratches."
+        },
+        {
+          "name": "Sailcloth",
+          "rule": "Non-metal; roughness 0.85-0.95; no visible weave, broad painted folds and thick seams; age shows as one or two colour fades and large contrasting patches."
+        },
+        {
+          "name": "Iron and brass",
+          "rule": "Metalness 1 on bare metal, 0 on painted areas; iron roughness 0.5-0.7, brass 0.3-0.5; near-flat normals with simple bevels; one bold highlight edge and rust as flat orange shapes."
+        },
+        {
+          "name": "Rock and bone",
+          "rule": "Non-metal; roughness 0.8-0.95, wet 0.35-0.5; large cut planes with brush-stroke colour changes and very light normals; weathering is a top-to-bottom colour fade plus a dark tide stripe."
+        }
+      ],
+      "ship_notes": "The same working brigantine deck plan with an upswept stern, bowed masts, oversized lanterns and a heavy wheel about 2 m across. The outline must be recognisable as a flat black shape, with carved curves doing the work that small detail does elsewhere.",
+      "ocean_notes": "Waves keep real size and motion but are coloured in broad jade and indigo facets, with foam drawn as clear, flowing shapes. Reflections are simplified to sky colour and a painted sun path, so the sea stays readable in any weather.",
+      "build_cost": "medium",
+      "build_reason": "Simple surfaces are light on the 2070 laptop, but a tiny team must build custom painted shaders and keep one hand across every asset, or it looks childish and loses the realism Kyle asked for.",
+      "prompts": {
+        "wheel": "Hand-painted stylised in-game screenshot, 16:9, first-person standing height behind a big, heavy spoked wooden ship's wheel on the raised stern deck of a two-masted brigantine under sail. Look forward along the whole ship: curving main deck, small cannons, gaff sail on the mainmast, square sails on the foremast, upswept bowsprit. A strange hooked island claws at the horizon. Low sunset in bold bands of light, violet shadows, coral, pale gold, sea jade and indigo palette. Visible brush strokes on plum timber, broad painted canvas folds, simple bevelled brass, thick rope. Believable ship, exaggerated tapering shapes. No text, logos or interface.",
+        "ship": "Hand-painted stylised in-game screenshot, 16:9, three-quarter bow view of a two-masted brigantine at sea, the whole ship visible from upswept bowsprit to high curved stern. Swelling square sails on the foremast, triangular headsails, gaff sail on the mainmast, hull heeling hard, spray flung in clear flowing shapes. Large believable waves painted in broad jade and indigo facets. Low sunset in bold bands, violet shadows, coral sky, pale gold rim light. Brush-stroked plum timber, shell-pink canvas with large patches, oversized brass lanterns, thick simplified rigging. Exaggerated tapering silhouette with believable weight. No text, logos or interface.",
+        "island": "Hand-painted stylised in-game screenshot, 16:9, approaching by sea a leaning island whose landmark is the ribcage of a colossal ancient sea creature, its hooked ribs arching over a glowing jade lagoon. A small crooked timber settlement is built among the ribs, with stacked huts, rope bridges and gold lanterns. A two-masted brigantine lies at anchor beneath, tiny for scale. Low dawn light in bold bands, violet shadows, coral and pale gold sky, indigo cliffs. Brush-stroked shell-pink bone, large cut rock planes, plum timber, simplified reflections and clear foam shapes. Dramatic exaggerated silhouettes. No text, logos or interface."
+      }
+    }
+  ],
+  "recommendation": {
+    "id": "b",
+    "why": "It best matches a realistic ship with a high-adventure spirit, gives the clear silhouettes a first-person crew needs, and is the safest fit for scripted models and the 2070 laptop. Its look relies on strict proportion and colour rules, so test the wheel, one sail and a patch of sea on the laptop before building more."
+  }
+}

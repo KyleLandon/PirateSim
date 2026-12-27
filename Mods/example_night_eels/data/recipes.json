@@ -1,0 +1,13 @@
+[
+  {
+    "makes": "example_night_eels:eel_pie",
+    "count": 4,
+    "job": "cook",
+    "station": "kitchen",
+    "seconds": 45,
+    "uses": {
+      "example_night_eels:glass_eel": 3,
+      "grain": 1
+    }
+  }
+]

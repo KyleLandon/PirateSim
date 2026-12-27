@@ -1,0 +1,10 @@
+{
+  "id": "base",
+  "name": "PirateSim base game",
+  "version": "0.1.0",
+  "api": 1,
+  "authors": [
+    "Kyle Landon"
+  ],
+  "description": "Everything the game ships with. It loads through the same door as every other mod."
+}

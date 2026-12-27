@@ -1,0 +1,165 @@
+[
+ {
+  "id": "tavern",
+  "name": "Tavern",
+  "owner": "tavern",
+  "sells": [
+   "fish_stew",
+   "spirits",
+   "meat_pie"
+  ],
+  "hires": [
+   "cook",
+   "server"
+  ],
+  "why_visit": "Meet crews, hear rumours, hire hands"
+ },
+ {
+  "id": "eating_house",
+  "name": "Eating house",
+  "owner": "cook",
+  "sells": [
+   "captains_table",
+   "fish_stew",
+   "bread"
+  ],
+  "hires": [
+   "cook",
+   "server"
+  ],
+  "why_visit": "A good meal keeps you steady at sea"
+ },
+ {
+  "id": "fishmonger",
+  "name": "Fishmonger",
+  "owner": "fisher",
+  "sells": [
+   "silverfin",
+   "deep_eel",
+   "salt_fish"
+  ],
+  "hires": [
+   "shopkeeper",
+   "hauler"
+  ],
+  "why_visit": "Fresh stock from the morning auction"
+ },
+ {
+  "id": "general_store",
+  "name": "General store",
+  "owner": "shopkeeper",
+  "sells": [
+   "rope",
+   "nails",
+   "lantern",
+   "axe"
+  ],
+  "hires": [
+   "shopkeeper",
+   "hauler"
+  ],
+  "why_visit": "Everything a crew forgot"
+ },
+ {
+  "id": "smithy",
+  "name": "Smithy",
+  "owner": "smith",
+  "sells": [
+   "nails",
+   "pry_bar",
+   "cutlass"
+  ],
+  "hires": [
+   "smith"
+  ],
+  "why_visit": "Tools and repairs"
+ },
+ {
+  "id": "shipyard",
+  "name": "Shipyard",
+  "owner": "shipwright",
+  "sells": [
+   "repair_kit",
+   "plank",
+   "spare_sail"
+  ],
+  "hires": [
+   "shipwright",
+   "ropemaker"
+  ],
+  "why_visit": "Repairs, new fittings and paint"
+ },
+ {
+  "id": "surgery",
+  "name": "Surgery",
+  "owner": "surgeon",
+  "sells": [
+   "bandage",
+   "herbs"
+  ],
+  "hires": [
+   "surgeon"
+  ],
+  "why_visit": "Get patched up"
+ },
+ {
+  "id": "tailor_shop",
+  "name": "Tailor",
+  "owner": "tailor",
+  "sells": [
+   "oilskin",
+   "disguise"
+  ],
+  "hires": [
+   "tailor"
+  ],
+  "why_visit": "New look, warm coat, no questions"
+ },
+ {
+  "id": "chart_house",
+  "name": "Chart house",
+  "owner": "cartographer",
+  "sells": [
+   "chart",
+   "spyglass"
+  ],
+  "hires": [
+   "cartographer"
+  ],
+  "why_visit": "Buy this month’s coastline"
+ },
+ {
+  "id": "print_shop",
+  "name": "Print shop",
+  "owner": "crier",
+  "sells": [
+   "news_sheet"
+  ],
+  "hires": [
+   "crier"
+  ],
+  "why_visit": "News, posters and paid notices"
+ },
+ {
+  "id": "counting_house",
+  "name": "Counting house",
+  "owner": "banker",
+  "sells": [],
+  "hires": [
+   "banker"
+  ],
+  "why_visit": "Deposits, loans and strongboxes"
+ },
+ {
+  "id": "land_office",
+  "name": "Land office",
+  "owner": "land_agent",
+  "sells": [
+   "deed"
+  ],
+  "hires": [
+   "land_agent"
+  ],
+  "why_visit": "Homes, shops and moorings"
+ }
+]

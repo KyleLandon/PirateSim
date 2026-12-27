@@ -20,7 +20,7 @@ Salt and Timber look, Hangmoor, the Swallow, real sailing with a crew, the briga
 ## The engine of the economy
 The sea drops, new wrecks appear, salvagers strip them, crafters turn scrap into parts, and ships wear out using those parts. No trade can do everything alone, so people have to talk. Server-made jobs pay little; other players pay well.
 
-Starter content is in `Data/` (jobs, items, recipes, quests). `python3 Tests/check_content.py` proves everything can be obtained and nothing points at a missing item. Numbers are placeholders until people play.
+Starter content is in `Mods/base/data` (jobs, items, recipes, quests). `python3 Tests/check_content.py` proves everything can be obtained and nothing points at a missing item. Numbers are placeholders until people play.
 
 ## Tools for roleplay
 - **Voice carries by distance:** whisper, talk, shout. Fog and wind cut it down.
@@ -28,14 +28,14 @@ Starter content is in `Data/` (jobs, items, recipes, quests). `python3 Tests/che
 - **Papers are real objects:** ship papers, charts, contracts, wanted posters. They can be shown, stolen or forged.
 - **Crafting is seen and heard.** You stand at a forge or sawpit where others can walk up, not in a menu anywhere.
 - **Quests start stories, not checklists.** Good ones need another player or end in a choice others notice.
-- **Hosts can change the rules.** Jobs, items, recipes and quests are plain data files, not code.
+- **Hosts can change the rules.** Mods are supported from the first system, not added later. See `Docs/Modding.md`.
 
 ## Cops and robbers (Kyle, 26 Dec 2026)
 Kyle's words: "a cops and robber style system, where the Government is hunting the pirates. like Cops from GTA5. the Government can have its own hierarchy and roleplaying systems."
 
 **The conflict:** the sea uncovers wrecks and land. The Tide Office says all of it belongs to the state and sells permits. Crews who take it anyway are pirates. Both sides have a point, so good people can end up on either.
 
-- Data: `Data/factions.json` (branches, ranks, crew roles) and `Data/law.json` (wanted levels, crimes, limits).
+- Data: `Mods/base/data/factions.json` (branches, ranks, crew roles) and `Mods/base/data/law.json` (wanted levels, crimes, limits).
 - **Heat needs a witness.** Officers know only what was seen or proved: a description, then a face, a name, a ship.
 - **The chase is the show.** Signal, run, hide in fog, get boarded, get searched. Cold blue-white lamps mean the law; amber means everyone else.
 - **Capture, not killing.** Fines, seized cargo, a short cell, an impounded ship. Never a deleted ship.
@@ -46,7 +46,7 @@ Kyle's words: "a cops and robber style system, where the Government is hunting t
 ## The full set (Kyle, 26 Dec 2026)
 Kyle's words: "we would need store owners, fisherman, fishing guild, restaurant owners and workers, just take everything that GTA5 RP has and lets add it to our systems."
 
-`Data/systems.json` lists every GTA RP system with our version, its stage and what it depends on. `Data/businesses.json` holds what players can own and who they hire. `Data/guilds.json` holds the four guilds. We take the ideas, never anyone's code, names, maps or art.
+`Docs/Preproduction/systems.json` lists every GTA RP system with our version, its stage and what it depends on. `Mods/base/data/businesses.json` holds what players can own and who they hire. `Mods/base/data/guilds.json` holds the four guilds. We take the ideas, never anyone's code, names, maps or art.
 
 Real jobs need real demand: food must matter to crews, shops hold only goods someone made, and computer-run keepers fill gaps at worse prices when the town is quiet.
 

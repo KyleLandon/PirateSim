@@ -1,0 +1,9 @@
+{
+ "business_rules": [
+  "A person buys the deed, picks the name and sets prices and wages",
+  "Shelves are only filled by real goods someone caught, made or hauled",
+  "If the owner is away a hired keeper sells basics at a worse price",
+  "An owner absent for 30 days gets a warning, then the deed goes to auction",
+  "One business per player at first, so a few people cannot own the city"
+ ]
+}

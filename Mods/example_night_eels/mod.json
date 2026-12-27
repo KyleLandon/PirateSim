@@ -1,0 +1,20 @@
+{
+  "id": "example_night_eels",
+  "name": "Night eels",
+  "version": "1.0.0",
+  "api": 1,
+  "authors": [
+    "PirateSim"
+  ],
+  "description": "Adds a new fish and a pie, and makes foggy nights worth fishing. Shows new content, patches, events and calling another mod.",
+  "needs": {
+    "base": "0.1.0",
+    "example_harbour_tax": "1.0.0"
+  },
+  "permissions": [
+    "inventory"
+  ],
+  "server": [
+    "server/main.luau"
+  ]
+}

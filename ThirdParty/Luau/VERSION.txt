@@ -1,0 +1,1 @@
+Luau, https://github.com/luau-lang/luau, commit 658989e5a686c2983fc47bbf28c20a4733aef232 (18 Dec 2026). MIT licence. Unmodified; only VM, Compiler, Ast, Common and Bytecode are kept.

@@ -1,0 +1,19 @@
+{
+  "id": "example_harbour_tax",
+  "name": "Harbour tax",
+  "version": "1.0.0",
+  "api": 1,
+  "authors": [
+    "PirateSim"
+  ],
+  "description": "The Tide Office takes a cut of every sale. Shows filters, saved data and exports.",
+  "needs": {
+    "base": "0.1.0"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "server": [
+    "server/main.luau"
+  ]
+}

@@ -20,12 +20,14 @@ Spot a sail, use the wind to catch it, fight, board, split the loot, slip home, 
 ## Decided
 - First person throughout.
 - One ship, done well: a 24 m two-masted brigantine with a big spoked wheel on a raised stern deck. It replaces the 8 m test sloop.
+- Losing a voyage costs all of that trip's loot and ship repairs, never the ship.
+- No PvP for now. It is wanted later, so do not rule it out.
 - Real sailing rules, with a crew that covers the fiddly parts. Automatic sail trim is on until you take over.
 - Co-op first, not solo with an AI crew. The host's machine owns the ship for now.
 - The world is invented, not the historical Caribbean. The sea is draining into a giant whirlpool.
 
 ## Still open (Kyle decides)
-- How harsh is losing: lose the ship, the cargo, or just time?
+- Is banked silver safe after a failed voyage? (Suggested: yes, plus a free patch job so nobody gets stuck.)
 
 ## Milestones
 | # | Name | You can | Passes when |

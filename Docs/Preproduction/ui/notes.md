@@ -11,3 +11,6 @@ Rules
 - Keep 5% clear at every edge. Never cover the horizon, bow or wheel.
 - Show a cue only while it is useful; the heading line leaves when a fight starts.
 - The chart never shows a live ship position.
+
+## 26 Dec 2026
+Recoloured for Salt and Timber. Added `CrewUp` (forming a crew) and `Aftermath` (failed voyage). Build from the boards here, not the older bright palette. Numbers, names and prices are placeholders.

@@ -64,5 +64,92 @@
   "name": "Smuggler",
   "does": "Moves banned cargo past the Watch",
   "needs_others_for": "Fake papers and a quiet crew"
+ },
+ {
+  "id": "hunter",
+  "name": "Hunter",
+  "does": "Tracks game on the islands for meat and hides",
+  "needs_others_for": "A ship to get there and cooks to buy the meat"
+ },
+ {
+  "id": "farmer",
+  "name": "Farmer",
+  "does": "Grows grain, hemp and vegetables on the old seabed",
+  "needs_others_for": "Tools and a buyer"
+ },
+ {
+  "id": "cook",
+  "name": "Cook",
+  "does": "Runs a kitchen for a tavern, a ship or a stall",
+  "needs_others_for": "Fish, meat, grain and herbs"
+ },
+ {
+  "id": "tailor",
+  "name": "Tailor",
+  "does": "Makes coats, hats and disguises",
+  "needs_others_for": "Hides, cloth and customers who want to look different"
+ },
+ {
+  "id": "server",
+  "name": "Server",
+  "does": "Takes orders, carries food and hears everything",
+  "needs_others_for": "A tavern or eating house that is hiring",
+  "paid_by": "Wages and tips"
+ },
+ {
+  "id": "shopkeeper",
+  "name": "Shopkeeper",
+  "does": "Buys stock, sets prices and hires staff",
+  "needs_others_for": "Crafters and haulers to keep the shelves full",
+  "paid_by": "Shop profit"
+ },
+ {
+  "id": "hauler",
+  "name": "Hauler",
+  "does": "Moves goods between docks, shops and islands",
+  "needs_others_for": "Shops with empty shelves",
+  "paid_by": "Paid per delivery"
+ },
+ {
+  "id": "ferryman",
+  "name": "Ferryman",
+  "does": "Rows people across the harbour and out to moored ships",
+  "needs_others_for": "Passengers",
+  "paid_by": "Fares"
+ },
+ {
+  "id": "salvage_tug",
+  "name": "Tug crew",
+  "does": "Tows wrecked and seized ships home",
+  "needs_others_for": "Other people having a bad day",
+  "paid_by": "Towing fees"
+ },
+ {
+  "id": "advocate",
+  "name": "Advocate",
+  "does": "Defends people in court",
+  "needs_others_for": "Clients and evidence",
+  "paid_by": "Client fees"
+ },
+ {
+  "id": "crier",
+  "name": "Town crier",
+  "does": "Prints the news sheet and shouts the headlines",
+  "needs_others_for": "Sources who talk",
+  "paid_by": "Sheet sales and paid notices"
+ },
+ {
+  "id": "land_agent",
+  "name": "Land agent",
+  "does": "Sells and rents homes, shops and moorings",
+  "needs_others_for": "Owners and buyers",
+  "paid_by": "Commission"
+ },
+ {
+  "id": "banker",
+  "name": "Banker",
+  "does": "Guards deposits and makes loans",
+  "needs_others_for": "Trust",
+  "paid_by": "Loan interest, capped by the Governor"
  }
 ]

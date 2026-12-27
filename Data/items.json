@@ -43,7 +43,7 @@
   "id": "hemp",
   "name": "Hemp",
   "kind": "material",
-  "gathered_by": "ropemaker",
+  "gathered_by": "farmer",
   "weight_kg": 2,
   "note": ""
  },
@@ -67,7 +67,7 @@
   "id": "grain",
   "name": "Grain",
   "kind": "material",
-  "gathered_by": "tavern",
+  "gathered_by": "farmer",
   "weight_kg": 5,
   "note": ""
  },
@@ -246,5 +246,133 @@
   "gathered_by": null,
   "weight_kg": 0.1,
   "note": "A careful Watch officer can spot them"
+ },
+ {
+  "id": "meat",
+  "name": "Game meat",
+  "kind": "food",
+  "gathered_by": "hunter",
+  "weight_kg": 2,
+  "note": "Spoils in two days"
+ },
+ {
+  "id": "hide",
+  "name": "Hide",
+  "kind": "material",
+  "gathered_by": "hunter",
+  "weight_kg": 3,
+  "note": ""
+ },
+ {
+  "id": "vegetables",
+  "name": "Vegetables",
+  "kind": "food",
+  "gathered_by": "farmer",
+  "weight_kg": 1,
+  "note": ""
+ },
+ {
+  "id": "salt",
+  "name": "Salt",
+  "kind": "material",
+  "gathered_by": "salvager",
+  "weight_kg": 1,
+  "note": "Keeps food from spoiling"
+ },
+ {
+  "id": "silverfin",
+  "name": "Silverfin",
+  "kind": "food",
+  "gathered_by": "fisher",
+  "weight_kg": 4,
+  "note": "Common, sold by the basket"
+ },
+ {
+  "id": "deep_eel",
+  "name": "Deep eel",
+  "kind": "food",
+  "gathered_by": "fisher",
+  "weight_kg": 9,
+  "note": "Only bites at night"
+ },
+ {
+  "id": "kingfish",
+  "name": "Pale kingfish",
+  "kind": "food",
+  "gathered_by": "fisher",
+  "weight_kg": 40,
+  "note": "One a week in the whole city. Auction only"
+ },
+ {
+  "id": "salt_fish",
+  "name": "Salted fish",
+  "kind": "food",
+  "gathered_by": null,
+  "weight_kg": 1,
+  "note": "Lasts for weeks at sea"
+ },
+ {
+  "id": "bread",
+  "name": "Bread",
+  "kind": "food",
+  "gathered_by": null,
+  "weight_kg": 0.5,
+  "note": ""
+ },
+ {
+  "id": "meat_pie",
+  "name": "Meat pie",
+  "kind": "food",
+  "gathered_by": null,
+  "weight_kg": 0.6,
+  "note": ""
+ },
+ {
+  "id": "captains_table",
+  "name": "Captain’s table",
+  "kind": "food",
+  "gathered_by": null,
+  "weight_kg": 3,
+  "note": "Feeds a crew of four"
+ },
+ {
+  "id": "oilskin",
+  "name": "Oilskin coat",
+  "kind": "clothing",
+  "gathered_by": null,
+  "weight_kg": 3,
+  "note": "Keeps rain and cold off"
+ },
+ {
+  "id": "disguise",
+  "name": "Plain coat and hat",
+  "kind": "clothing",
+  "gathered_by": null,
+  "weight_kg": 2,
+  "note": "Changes how strangers describe you"
+ },
+ {
+  "id": "news_sheet",
+  "name": "News sheet",
+  "kind": "paper",
+  "gathered_by": null,
+  "weight_kg": 0.1,
+  "note": ""
+ },
+ {
+  "id": "deed",
+  "name": "Property deed",
+  "kind": "paper",
+  "gathered_by": null,
+  "weight_kg": 0.1,
+  "note": "Whoever holds it owns the place"
+ },
+ {
+  "id": "lockpick",
+  "name": "Lockpick",
+  "kind": "tool",
+  "gathered_by": null,
+  "weight_kg": 0.2,
+  "note": "Carrying one is a crime"
  }
 ]

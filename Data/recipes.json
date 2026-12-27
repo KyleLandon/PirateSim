@@ -151,7 +151,7 @@
  {
   "makes": "fish_stew",
   "count": 4,
-  "job": "tavern",
+  "job": "cook",
   "station": "kitchen",
   "seconds": 40,
   "uses": {
@@ -221,6 +221,105 @@
   "seconds": 60,
   "uses": {
    "paper": 1
+  }
+ },
+ {
+  "makes": "salt_fish",
+  "count": 4,
+  "job": "fisher",
+  "station": "smokehouse",
+  "seconds": 40,
+  "uses": {
+   "silverfin": 2,
+   "salt": 1
+  }
+ },
+ {
+  "makes": "bread",
+  "count": 4,
+  "job": "cook",
+  "station": "kitchen",
+  "seconds": 30,
+  "uses": {
+   "grain": 1
+  }
+ },
+ {
+  "makes": "meat_pie",
+  "count": 4,
+  "job": "cook",
+  "station": "kitchen",
+  "seconds": 45,
+  "uses": {
+   "meat": 1,
+   "grain": 1,
+   "vegetables": 1
+  }
+ },
+ {
+  "makes": "captains_table",
+  "count": 1,
+  "job": "cook",
+  "station": "kitchen",
+  "seconds": 90,
+  "uses": {
+   "deep_eel": 1,
+   "vegetables": 2,
+   "bread": 2,
+   "spirits": 1
+  }
+ },
+ {
+  "makes": "oilskin",
+  "count": 1,
+  "job": "tailor",
+  "station": "workbench",
+  "seconds": 60,
+  "uses": {
+   "sailcloth": 1,
+   "tar": 1,
+   "hide": 1
+  }
+ },
+ {
+  "makes": "disguise",
+  "count": 1,
+  "job": "tailor",
+  "station": "workbench",
+  "seconds": 50,
+  "uses": {
+   "sailcloth": 1,
+   "hide": 1
+  }
+ },
+ {
+  "makes": "news_sheet",
+  "count": 10,
+  "job": "crier",
+  "station": "press",
+  "seconds": 45,
+  "uses": {
+   "paper": 2
+  }
+ },
+ {
+  "makes": "deed",
+  "count": 1,
+  "job": "land_agent",
+  "station": "desk",
+  "seconds": 20,
+  "uses": {
+   "paper": 1
+  }
+ },
+ {
+  "makes": "lockpick",
+  "count": 2,
+  "job": "smith",
+  "station": "workbench",
+  "seconds": 30,
+  "uses": {
+   "scrap_iron": 1
   }
  }
 ]

@@ -43,11 +43,21 @@ Kyle's words: "a cops and robber style system, where the Government is hunting t
 - **Guard against abuse:** separate Court, logged actions, a cap on officers, computer patrols in quiet hours.
 - Cannon fights and killing between players still wait for the PvP stage.
 
+## The full set (Kyle, 26 Dec 2026)
+Kyle's words: "we would need store owners, fisherman, fishing guild, restaurant owners and workers, just take everything that GTA5 RP has and lets add it to our systems."
+
+`Data/systems.json` lists every GTA RP system with our version, its stage and what it depends on. `Data/businesses.json` holds what players can own and who they hire. `Data/guilds.json` holds the four guilds. We take the ideas, never anyone's code, names, maps or art.
+
+Real jobs need real demand: food must matter to crews, shops hold only goods someone made, and computer-run keepers fill gaps at worse prices when the town is quiet.
+
 ## Order of work
-1. **The Run (4 friends, two ships, one cove, one dock).** Two smuggle a cargo home, two hunt them from a cutter. Fog, lamps, a chase, a boarding hook, a search. No cannons, no saving. Then swap sides. Passes when both sides want another go unprompted. The salvage and crafting day follows on the same dock.
-2. **A small lasting town (16).** Dedicated server, saved characters, distance voice, six jobs, admin tools for kicks, bans and logs.
-3. **Law and crime (32).** Full Tide Office ranks, warrants, court, bounties and cells. Then PvP, with rules.
-4. **Other people's servers (32+).** Release server files so communities host their own rules.
+Do not start a stage until the one before it has passed with real players.
+
+1. **The Run (4 friends, two ships, one cove, one dock).** Two smuggle a cargo home, two hunt them from a cutter. Fog, lamps, a chase, a boarding hook, a search. No cannons, no saving. Then swap sides. Passes when both sides want another go unprompted.
+2. **A working dock (4 to 8).** Salvage, fish, craft, cook, trade, repair. Passes when players split into jobs without being told.
+3. **A living town (16).** Dedicated server, saved characters, coin, shops, taverns, guilds, medics, messages. Passes when strangers come back on their own the next day.
+4. **Law and crime (32).** Full Tide Office, court, cells, crews with territory, contraband, robberies, housing.
+5. **Everyone's city (32+).** Elections, PvP, events, and server files so communities host their own rules.
 
 ## Known hard parts
 - FiveM started with GTA V's finished city, cars, clothes and animations. We build all of that, so begin with one dock.

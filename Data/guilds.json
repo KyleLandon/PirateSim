@@ -1,0 +1,88 @@
+[
+ {
+  "id": "fishing",
+  "name": "The Netmakers’ Hall",
+  "plain_name": "Fishing guild",
+  "for_jobs": [
+   "fisher",
+   "ropemaker"
+  ],
+  "ranks": [
+   "Deckhand",
+   "Netter",
+   "Boat master",
+   "Guildmaster"
+  ],
+  "runs": [
+   "The dawn fish auction",
+   "Weekly biggest-catch contest",
+   "Shared boats and nets for new members"
+  ],
+  "power": "Votes each month on catch limits. Overfish a ground and it goes quiet.",
+  "conflict": "Poachers sell cheap at the back door, and hungry taverns buy."
+ },
+ {
+  "id": "makers",
+  "name": "The Wrights’ Table",
+  "plain_name": "Crafters’ guild",
+  "for_jobs": [
+   "shipwright",
+   "smith",
+   "woodcutter",
+   "tailor"
+  ],
+  "ranks": [
+   "Apprentice",
+   "Journeyman",
+   "Master",
+   "Guildmaster"
+  ],
+  "runs": [
+   "Apprenticeships",
+   "A quality mark on good work"
+  ],
+  "power": "Decides who may stamp the mark",
+  "conflict": "Fakes with a forged stamp."
+ },
+ {
+  "id": "trade",
+  "name": "The Merchants’ Bench",
+  "plain_name": "Shop and tavern owners",
+  "for_jobs": [
+   "shopkeeper",
+   "tavern",
+   "cook",
+   "hauler"
+  ],
+  "ranks": [
+   "Stallholder",
+   "Trader",
+   "Merchant",
+   "Bench speaker"
+  ],
+  "runs": [
+   "Bulk orders",
+   "Shared guards"
+  ],
+  "power": "Bargains with the Governor over taxes",
+  "conflict": "Price fixing and protection money."
+ },
+ {
+  "id": "healers",
+  "name": "The Lantern Ward",
+  "plain_name": "Medics",
+  "for_jobs": [
+   "surgeon"
+  ],
+  "ranks": [
+   "Orderly",
+   "Surgeon",
+   "Head surgeon"
+  ],
+  "runs": [
+   "Rescue calls at sea and ashore"
+  ],
+  "power": "Neutral. Treats both sides and tells neither.",
+  "conflict": "Everyone wants to know who came in bleeding."
+ }
+]

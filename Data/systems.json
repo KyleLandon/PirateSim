@@ -1,0 +1,433 @@
+{
+ "stages": [
+  "The Run",
+  "A working dock",
+  "A living town",
+  "Law and crime",
+  "Everyone’s city"
+ ],
+ "systems": [
+  {
+   "id": "voice",
+   "gta_rp": "Distance voice chat",
+   "ours": "Whisper, talk, shout. Fog and wind cut it down",
+   "stage": 1,
+   "needs": []
+  },
+  {
+   "id": "ships",
+   "gta_rp": "Cars",
+   "ours": "Ships that need a crew",
+   "stage": 1,
+   "needs": []
+  },
+  {
+   "id": "chase",
+   "gta_rp": "Police chases",
+   "ours": "Cutters, cold lamps and fog",
+   "stage": 1,
+   "needs": [
+    "ships"
+   ]
+  },
+  {
+   "id": "search",
+   "gta_rp": "Pat-downs and car searches",
+   "ours": "Search a crew or a hold",
+   "stage": 1,
+   "needs": []
+  },
+  {
+   "id": "inventory",
+   "gta_rp": "Inventory",
+   "ours": "A pack with real weight, and a ship’s hold",
+   "stage": 2,
+   "needs": []
+  },
+  {
+   "id": "crafting",
+   "gta_rp": "Crafting",
+   "ours": "Benches in public places",
+   "stage": 2,
+   "needs": [
+    "inventory"
+   ]
+  },
+  {
+   "id": "gathering",
+   "gta_rp": "Mining, farming, hunting",
+   "ours": "Salvage, farming, hunting, timber",
+   "stage": 2,
+   "needs": [
+    "inventory"
+   ]
+  },
+  {
+   "id": "fishing",
+   "gta_rp": "Fishing",
+   "ours": "Lines, nets, night catches and a rare kingfish",
+   "stage": 2,
+   "needs": [
+    "inventory"
+   ]
+  },
+  {
+   "id": "trade",
+   "gta_rp": "Player trading",
+   "ours": "Hand it over, face to face",
+   "stage": 2,
+   "needs": [
+    "inventory"
+   ]
+  },
+  {
+   "id": "repair",
+   "gta_rp": "Mechanics",
+   "ours": "Shipwrights",
+   "stage": 2,
+   "needs": [
+    "crafting",
+    "ships"
+   ]
+  },
+  {
+   "id": "admin_basic",
+   "gta_rp": "Admin tools",
+   "ours": "Kick, ban, action log, undo a theft by a cheater",
+   "stage": 2,
+   "needs": []
+  },
+  {
+   "id": "characters",
+   "gta_rp": "Character creator",
+   "ours": "Face, voice, scars and a past",
+   "stage": 3,
+   "needs": []
+  },
+  {
+   "id": "saving",
+   "gta_rp": "Saved characters",
+   "ours": "One lasting life per slot, three slots",
+   "stage": 3,
+   "needs": [
+    "characters"
+   ]
+  },
+  {
+   "id": "introductions",
+   "gta_rp": "Unknown names",
+   "ours": "Strangers until introduced",
+   "stage": 3,
+   "needs": [
+    "characters"
+   ]
+  },
+  {
+   "id": "money",
+   "gta_rp": "Banking and ATMs",
+   "ours": "Coin you carry, coin in the counting house",
+   "stage": 3,
+   "needs": [
+    "saving"
+   ]
+  },
+  {
+   "id": "jobs",
+   "gta_rp": "Job centre and wages",
+   "ours": "The hiring bench on the dock",
+   "stage": 3,
+   "needs": [
+    "saving"
+   ]
+  },
+  {
+   "id": "businesses",
+   "gta_rp": "Player-owned shops",
+   "ours": "Taverns, shops, shipyards with staff and stock",
+   "stage": 3,
+   "needs": [
+    "money",
+    "jobs",
+    "trade"
+   ]
+  },
+  {
+   "id": "restaurants",
+   "gta_rp": "Restaurants",
+   "ours": "Kitchens where owners, cooks and servers each have work",
+   "stage": 3,
+   "needs": [
+    "businesses",
+    "crafting"
+   ]
+  },
+  {
+   "id": "needs",
+   "gta_rp": "Hunger and thirst",
+   "ours": "Good food helps you. Nobody starves to death",
+   "stage": 3,
+   "needs": [
+    "restaurants"
+   ]
+  },
+  {
+   "id": "guilds",
+   "gta_rp": "Unions and job ranks",
+   "ours": "Guilds with votes, ranks and rivals",
+   "stage": 3,
+   "needs": [
+    "jobs"
+   ]
+  },
+  {
+   "id": "messages",
+   "gta_rp": "Phone and texts",
+   "ours": "Messenger boys, sealed letters and gulls between ships",
+   "stage": 3,
+   "needs": [
+    "saving"
+   ]
+  },
+  {
+   "id": "news",
+   "gta_rp": "News, Twitter and ads",
+   "ours": "A printed sheet, the crier and the notice wall",
+   "stage": 3,
+   "needs": [
+    "messages"
+   ]
+  },
+  {
+   "id": "clothing",
+   "gta_rp": "Clothing and barber shops",
+   "ours": "Tailor and barber",
+   "stage": 3,
+   "needs": [
+    "characters",
+    "businesses"
+   ]
+  },
+  {
+   "id": "mooring",
+   "gta_rp": "Garages and dealerships",
+   "ours": "Moorings, and a shipyard that sells boats",
+   "stage": 3,
+   "needs": [
+    "ships",
+    "saving"
+   ]
+  },
+  {
+   "id": "medics",
+   "gta_rp": "Ambulance and hospital",
+   "ours": "The Lantern Ward: carry, treat, recover",
+   "stage": 3,
+   "needs": [
+    "jobs"
+   ]
+  },
+  {
+   "id": "emotes",
+   "gta_rp": "Emotes and dances",
+   "ours": "Lean, sit, salute, work songs, dance",
+   "stage": 3,
+   "needs": [
+    "characters"
+   ]
+  },
+  {
+   "id": "taxi",
+   "gta_rp": "Taxi",
+   "ours": "Ferrymen",
+   "stage": 3,
+   "needs": [
+    "jobs",
+    "ships"
+   ]
+  },
+  {
+   "id": "tow",
+   "gta_rp": "Tow trucks",
+   "ours": "Tug crews",
+   "stage": 3,
+   "needs": [
+    "jobs",
+    "ships"
+   ]
+  },
+  {
+   "id": "ranks",
+   "gta_rp": "Police ranks",
+   "ours": "The Tide Office ladder",
+   "stage": 4,
+   "needs": [
+    "jobs"
+   ]
+  },
+  {
+   "id": "records",
+   "gta_rp": "Police computer",
+   "ours": "A paper records room that can be burgled",
+   "stage": 4,
+   "needs": [
+    "ranks",
+    "search"
+   ]
+  },
+  {
+   "id": "dispatch",
+   "gta_rp": "Dispatch calls",
+   "ours": "Alarm bells, signal lamps and runners",
+   "stage": 4,
+   "needs": [
+    "ranks",
+    "messages"
+   ]
+  },
+  {
+   "id": "court",
+   "gta_rp": "Courts and lawyers",
+   "ours": "Magistrate, advocates and a jury of players",
+   "stage": 4,
+   "needs": [
+    "records"
+   ]
+  },
+  {
+   "id": "prison",
+   "gta_rp": "Prison",
+   "ours": "Cells and the hulks, with work and escapes",
+   "stage": 4,
+   "needs": [
+    "court"
+   ]
+  },
+  {
+   "id": "gangs",
+   "gta_rp": "Gangs and turf",
+   "ours": "Crews with coves they hold and defend",
+   "stage": 4,
+   "needs": [
+    "chase",
+    "saving"
+   ]
+  },
+  {
+   "id": "contraband",
+   "gta_rp": "Drugs",
+   "ours": "Black powder, untaxed spirits, stolen relics",
+   "stage": 4,
+   "needs": [
+    "trade",
+    "search"
+   ]
+  },
+  {
+   "id": "heists",
+   "gta_rp": "Bank and store robberies",
+   "ours": "Rob the counting house, the auction or a treasury ship",
+   "stage": 4,
+   "needs": [
+    "ranks",
+    "businesses",
+    "gangs"
+   ]
+  },
+  {
+   "id": "black_market",
+   "gta_rp": "Black market",
+   "ours": "A drifting market that moves every few days",
+   "stage": 4,
+   "needs": [
+    "contraband"
+   ]
+  },
+  {
+   "id": "housing",
+   "gta_rp": "Houses and furniture",
+   "ours": "Rooms, cliff houses and beached wrecks you furnish",
+   "stage": 4,
+   "needs": [
+    "money"
+   ]
+  },
+  {
+   "id": "burglary",
+   "gta_rp": "House robbery and lockpicking",
+   "ours": "Locks, lookouts and barking dogs",
+   "stage": 4,
+   "needs": [
+    "housing",
+    "ranks"
+   ]
+  },
+  {
+   "id": "elections",
+   "gta_rp": "Mayor elections",
+   "ours": "Vote in a Governor and a Magistrate",
+   "stage": 5,
+   "needs": [
+    "ranks",
+    "news"
+   ]
+  },
+  {
+   "id": "racing",
+   "gta_rp": "Street racing",
+   "ours": "Night races through the wreck field",
+   "stage": 5,
+   "needs": [
+    "ships",
+    "news"
+   ]
+  },
+  {
+   "id": "gambling",
+   "gta_rp": "Casino",
+   "ours": "Dice, cards and small boat races. Game silver only, never real money",
+   "stage": 5,
+   "needs": [
+    "businesses"
+   ]
+  },
+  {
+   "id": "pvp",
+   "gta_rp": "Gunfights",
+   "ours": "Cannons and blades with clear rules",
+   "stage": 5,
+   "needs": [
+    "medics",
+    "court",
+    "gangs"
+   ]
+  },
+  {
+   "id": "pets",
+   "gta_rp": "Pets",
+   "ours": "A ship’s cat, a dog, a rude parrot",
+   "stage": 5,
+   "needs": [
+    "characters"
+   ]
+  },
+  {
+   "id": "weddings",
+   "gta_rp": "Weddings and funerals",
+   "ours": "Bookable events with a real crowd",
+   "stage": 5,
+   "needs": [
+    "emotes"
+   ]
+  },
+  {
+   "id": "community_servers",
+   "gta_rp": "Custom servers",
+   "ours": "Others host and change jobs, items and rules",
+   "stage": 5,
+   "needs": [
+    "admin_basic",
+    "saving"
+   ]
+  }
+ ]
+}

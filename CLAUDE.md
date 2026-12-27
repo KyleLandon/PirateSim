@@ -5,11 +5,13 @@ Read `Docs/GameBible.md` before design work. Unreal Engine 5.9, C++ first, no bi
 ## Layout
 - `Source/Marine`: sailing physics. Plain C++, SI units, no Unreal types. Read `axes.hpp` before touching rotation.
 - `Source/PirateSim`: the game. `MarineConversions.h` is the only metre/centimetre boundary.
-- `Tests`: standalone sailing tests and the speed table tool.
+- `Data`: jobs, items, recipes and quests as plain JSON. Run `python3 Tests/check_content.py` after any change.
+- `Tests`: standalone sailing tests, the content check and the speed table tool.
 
 ## Rules
 - A person decides what is fun. Scripts judge speed, crashes and correctness. Never claim a feel improvement yourself.
 - Kyle put art style, world and UI first (Dec 2026). He picked **Salt and Timber** (direction `a`), with fog and storms as the norm and rare bright clear days. Lock one ship plan before modelling. Drafts live in `Docs/Preproduction/`.
+- Direction since 26 Dec 2026: a roleplaying game, like FiveM for pirates. See `Docs/Preproduction/roleplay.md`.
 - The team's roles are in `.claude/agents/`. Makers never judge their own art; use `blind-critic`.
 - The server owns the ship. Clients send intent only. Test new gameplay with two players.
 - Physics and the visible ocean must sample the same waves.

@@ -1,0 +1,94 @@
+[
+ {
+  "id": "first_plank",
+  "name": "A Hull Full of Holes",
+  "given_by": "shipwright",
+  "kind": "starter",
+  "steps": [
+   "Ride out to a fresh wreck",
+   "Pry loose the iron",
+   "Have nails made at the forge",
+   "Help fit the repair"
+  ],
+  "brings": {
+   "repair_kit": 1
+  },
+  "reward_silver": 60
+ },
+ {
+  "id": "cold_kitchen",
+  "name": "Cold Kitchen",
+  "given_by": "tavern",
+  "kind": "repeatable",
+  "steps": [
+   "Catch fish before the tide turns",
+   "Bring herbs from the marsh"
+  ],
+  "brings": {
+   "fish": 6,
+   "herbs": 2
+  },
+  "reward_silver": 40
+ },
+ {
+  "id": "lamp_oldquay",
+  "name": "Who Lights the Lamp?",
+  "given_by": "watch",
+  "kind": "story",
+  "steps": [
+   "Climb to the empty top quay at night",
+   "Find the clockwork",
+   "Decide who to tell"
+  ],
+  "brings": {},
+  "reward_silver": 120,
+  "choice": "Tell the Watch, tell the smugglers, or keep it quiet. Each opens a different next quest."
+ },
+ {
+  "id": "quiet_cargo",
+  "name": "Quiet Cargo",
+  "given_by": "smuggler",
+  "kind": "crime",
+  "steps": [
+   "Collect powder from a fogbound cove",
+   "Shutter your lantern",
+   "Get past the harbour check"
+  ],
+  "brings": {
+   "powder": 4
+  },
+  "reward_silver": 180,
+  "risk": "If the Watch finds it, the cargo is taken and the captain is fined."
+ },
+ {
+  "id": "new_ground",
+  "name": "New Ground",
+  "given_by": "cartographer",
+  "kind": "crew",
+  "steps": [
+   "Reach land uncovered this month",
+   "Take soundings all the way round",
+   "Bring home the first signed chart"
+  ],
+  "brings": {
+   "chart": 1
+  },
+  "reward_silver": 200
+ },
+ {
+  "id": "fever_ship",
+  "name": "The Fever Ship",
+  "given_by": "surgeon",
+  "kind": "crew",
+  "steps": [
+   "Find the ship flying a yellow flag",
+   "Keep her crew alive",
+   "Choose which harbour takes them"
+  ],
+  "brings": {
+   "bandage": 8,
+   "spirits": 2
+  },
+  "reward_silver": 150
+ }
+]

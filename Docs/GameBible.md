@@ -2,14 +2,16 @@
 
 **Feeling (Kyle, Dec 2026):** sailing around and having adventures with a crew, more realistic than the cartoonish pirate games. The world, characters and names are fully original.
 
-**Pitch:** A giant whirlpool is swallowing the sea, and you and your crew sail a ship you love to islands no one has ever walked on, before the water comes back.
+**Direction change (Kyle, 26 Dec 2026):** a roleplaying game, like FiveM but for pirates, with crafting, quests and items. Read `Docs/Preproduction/roleplay.md` first; where this file disagrees, that one wins.
+
+**Pitch:** Live a pirate's life in a harbour city the sea is leaving behind. Pick a trade, crew a ship, break the law or enforce it, while a giant whirlpool drains the world.
 
 **Look (Kyle's pick, 26 Dec 2026):** Salt and Timber. Realistic, weathered, true proportions. Fog and storms are the everyday mood; clear days break through in bright blue. Details in `Docs/Preproduction/directions.json`, direction `a`.
 
 **Structure (Kyle, 26 Dec 2026):** multiplayer. Players gather in a main city, group up and sail out on adventures together. It may grow towards an MMO later. Plan in `Docs/Preproduction/multiplayer.json`.
 
 ## The loop
-Spot a sail, use the wind to catch it, fight, board, split the loot, slip home, refit. Then go after something bigger.
+Take on work, find or make what it needs, deal with the people who have the rest, sail out, bring it home, get paid, build your name.
 
 ## What it should feel like
 1. **The wind is the opponent.** Winning a chase comes from choosing a better angle, not a faster ship.
@@ -39,7 +41,7 @@ Spot a sail, use the wind to catch it, fight, board, split the loot, slip home, 
 | 5 | Vertical slice | One island, one port, one enemy, real art and sound | Strangers finish it and ask what is next |
 
 ## Not now
-MMO servers, open world, ship classes, crafting, factions, character customisation. The city and the whirlpool are designed now but built after one voyage is fun with friends.
+MMO servers, open world, ship classes, PvP. The city and the whirlpool are designed now but built after one voyage is fun with friends.
 
 ## Limits
 - 60 fps on the Alienware laptop, not just the 5090.

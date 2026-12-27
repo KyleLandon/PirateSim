@@ -1,0 +1,226 @@
+[
+ {
+  "makes": "charcoal",
+  "count": 4,
+  "job": "woodcutter",
+  "station": "kiln",
+  "seconds": 60,
+  "uses": {
+   "timber": 1
+  }
+ },
+ {
+  "makes": "tar",
+  "count": 2,
+  "job": "woodcutter",
+  "station": "kiln",
+  "seconds": 60,
+  "uses": {
+   "timber": 1
+  }
+ },
+ {
+  "makes": "plank",
+  "count": 3,
+  "job": "shipwright",
+  "station": "sawpit",
+  "seconds": 30,
+  "uses": {
+   "timber": 1
+  }
+ },
+ {
+  "makes": "nails",
+  "count": 10,
+  "job": "smith",
+  "station": "forge",
+  "seconds": 25,
+  "uses": {
+   "scrap_iron": 1,
+   "charcoal": 1
+  }
+ },
+ {
+  "makes": "rope",
+  "count": 1,
+  "job": "ropemaker",
+  "station": "ropewalk",
+  "seconds": 30,
+  "uses": {
+   "hemp": 2
+  }
+ },
+ {
+  "makes": "sailcloth",
+  "count": 1,
+  "job": "ropemaker",
+  "station": "loom",
+  "seconds": 40,
+  "uses": {
+   "hemp": 3
+  }
+ },
+ {
+  "makes": "net",
+  "count": 1,
+  "job": "ropemaker",
+  "station": "ropewalk",
+  "seconds": 40,
+  "uses": {
+   "rope": 2
+  }
+ },
+ {
+  "makes": "axe",
+  "count": 1,
+  "job": "smith",
+  "station": "forge",
+  "seconds": 45,
+  "uses": {
+   "scrap_iron": 2,
+   "charcoal": 1,
+   "timber": 1
+  }
+ },
+ {
+  "makes": "pry_bar",
+  "count": 1,
+  "job": "smith",
+  "station": "forge",
+  "seconds": 40,
+  "uses": {
+   "scrap_iron": 2,
+   "charcoal": 1
+  }
+ },
+ {
+  "makes": "spyglass",
+  "count": 1,
+  "job": "smith",
+  "station": "workbench",
+  "seconds": 60,
+  "uses": {
+   "old_brass": 2
+  }
+ },
+ {
+  "makes": "lantern",
+  "count": 1,
+  "job": "smith",
+  "station": "workbench",
+  "seconds": 45,
+  "uses": {
+   "old_brass": 1,
+   "scrap_iron": 1
+  }
+ },
+ {
+  "makes": "cutlass",
+  "count": 1,
+  "job": "smith",
+  "station": "forge",
+  "seconds": 70,
+  "uses": {
+   "scrap_iron": 3,
+   "charcoal": 2,
+   "old_brass": 1
+  }
+ },
+ {
+  "makes": "powder",
+  "count": 2,
+  "job": "smith",
+  "station": "mill",
+  "seconds": 60,
+  "uses": {
+   "saltpetre": 3,
+   "sulphur": 1,
+   "charcoal": 1
+  }
+ },
+ {
+  "makes": "spirits",
+  "count": 2,
+  "job": "tavern",
+  "station": "still",
+  "seconds": 60,
+  "uses": {
+   "grain": 2
+  }
+ },
+ {
+  "makes": "fish_stew",
+  "count": 4,
+  "job": "tavern",
+  "station": "kitchen",
+  "seconds": 40,
+  "uses": {
+   "fish": 2,
+   "herbs": 1
+  }
+ },
+ {
+  "makes": "bandage",
+  "count": 4,
+  "job": "surgeon",
+  "station": "workbench",
+  "seconds": 20,
+  "uses": {
+   "sailcloth": 1,
+   "spirits": 1
+  }
+ },
+ {
+  "makes": "repair_kit",
+  "count": 1,
+  "job": "shipwright",
+  "station": "sawpit",
+  "seconds": 40,
+  "uses": {
+   "plank": 2,
+   "nails": 8,
+   "tar": 1
+  }
+ },
+ {
+  "makes": "spare_sail",
+  "count": 1,
+  "job": "ropemaker",
+  "station": "loom",
+  "seconds": 60,
+  "uses": {
+   "sailcloth": 3,
+   "rope": 1
+  }
+ },
+ {
+  "makes": "chart",
+  "count": 1,
+  "job": "cartographer",
+  "station": "desk",
+  "seconds": 60,
+  "uses": {
+   "paper": 1
+  }
+ },
+ {
+  "makes": "ship_papers",
+  "count": 1,
+  "job": "watch",
+  "station": "desk",
+  "seconds": 20,
+  "uses": {
+   "paper": 1
+  }
+ },
+ {
+  "makes": "fake_papers",
+  "count": 1,
+  "job": "smuggler",
+  "station": "desk",
+  "seconds": 60,
+  "uses": {
+   "paper": 1
+  }
+ }
+]

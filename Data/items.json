@@ -1,0 +1,250 @@
+[
+ {
+  "id": "scrap_iron",
+  "name": "Scrap iron",
+  "kind": "material",
+  "gathered_by": "salvager",
+  "weight_kg": 3,
+  "note": ""
+ },
+ {
+  "id": "old_brass",
+  "name": "Old brass",
+  "kind": "material",
+  "gathered_by": "salvager",
+  "weight_kg": 2,
+  "note": ""
+ },
+ {
+  "id": "sulphur",
+  "name": "Sulphur",
+  "kind": "material",
+  "gathered_by": "salvager",
+  "weight_kg": 1,
+  "note": ""
+ },
+ {
+  "id": "saltpetre",
+  "name": "Saltpetre",
+  "kind": "material",
+  "gathered_by": "salvager",
+  "weight_kg": 1,
+  "note": ""
+ },
+ {
+  "id": "timber",
+  "name": "Timber",
+  "kind": "material",
+  "gathered_by": "woodcutter",
+  "weight_kg": 12,
+  "note": ""
+ },
+ {
+  "id": "hemp",
+  "name": "Hemp",
+  "kind": "material",
+  "gathered_by": "ropemaker",
+  "weight_kg": 2,
+  "note": ""
+ },
+ {
+  "id": "herbs",
+  "name": "Marsh herbs",
+  "kind": "material",
+  "gathered_by": "surgeon",
+  "weight_kg": 0.2,
+  "note": ""
+ },
+ {
+  "id": "fish",
+  "name": "Fresh fish",
+  "kind": "food",
+  "gathered_by": "fisher",
+  "weight_kg": 1,
+  "note": "Spoils in two days"
+ },
+ {
+  "id": "grain",
+  "name": "Grain",
+  "kind": "material",
+  "gathered_by": "tavern",
+  "weight_kg": 5,
+  "note": ""
+ },
+ {
+  "id": "paper",
+  "name": "Paper",
+  "kind": "material",
+  "gathered_by": "cartographer",
+  "weight_kg": 0.1,
+  "note": ""
+ },
+ {
+  "id": "charcoal",
+  "name": "Charcoal",
+  "kind": "material",
+  "gathered_by": null,
+  "weight_kg": 2,
+  "note": ""
+ },
+ {
+  "id": "tar",
+  "name": "Tar",
+  "kind": "material",
+  "gathered_by": null,
+  "weight_kg": 4,
+  "note": ""
+ },
+ {
+  "id": "plank",
+  "name": "Oak plank",
+  "kind": "part",
+  "gathered_by": null,
+  "weight_kg": 6,
+  "note": ""
+ },
+ {
+  "id": "nails",
+  "name": "Nails",
+  "kind": "part",
+  "gathered_by": null,
+  "weight_kg": 1,
+  "note": ""
+ },
+ {
+  "id": "rope",
+  "name": "Rope",
+  "kind": "part",
+  "gathered_by": null,
+  "weight_kg": 3,
+  "note": ""
+ },
+ {
+  "id": "sailcloth",
+  "name": "Sailcloth",
+  "kind": "part",
+  "gathered_by": null,
+  "weight_kg": 4,
+  "note": ""
+ },
+ {
+  "id": "net",
+  "name": "Fishing net",
+  "kind": "tool",
+  "gathered_by": null,
+  "weight_kg": 4,
+  "note": ""
+ },
+ {
+  "id": "axe",
+  "name": "Axe",
+  "kind": "tool",
+  "gathered_by": null,
+  "weight_kg": 2,
+  "note": ""
+ },
+ {
+  "id": "pry_bar",
+  "name": "Pry bar",
+  "kind": "tool",
+  "gathered_by": null,
+  "weight_kg": 3,
+  "note": "Opens wrecks faster"
+ },
+ {
+  "id": "spyglass",
+  "name": "Spyglass",
+  "kind": "tool",
+  "gathered_by": null,
+  "weight_kg": 1,
+  "note": ""
+ },
+ {
+  "id": "lantern",
+  "name": "Shuttered lantern",
+  "kind": "tool",
+  "gathered_by": null,
+  "weight_kg": 1,
+  "note": "Can be closed to hide"
+ },
+ {
+  "id": "cutlass",
+  "name": "Cutlass",
+  "kind": "weapon",
+  "gathered_by": null,
+  "weight_kg": 1.5,
+  "note": ""
+ },
+ {
+  "id": "powder",
+  "name": "Black powder",
+  "kind": "supply",
+  "gathered_by": null,
+  "weight_kg": 2,
+  "note": "Banned in the city without a licence"
+ },
+ {
+  "id": "bandage",
+  "name": "Bandage",
+  "kind": "medicine",
+  "gathered_by": null,
+  "weight_kg": 0.2,
+  "note": ""
+ },
+ {
+  "id": "fish_stew",
+  "name": "Fish stew",
+  "kind": "food",
+  "gathered_by": null,
+  "weight_kg": 0.8,
+  "note": ""
+ },
+ {
+  "id": "spirits",
+  "name": "Spirits",
+  "kind": "supply",
+  "gathered_by": null,
+  "weight_kg": 1,
+  "note": ""
+ },
+ {
+  "id": "repair_kit",
+  "name": "Hull repair kit",
+  "kind": "supply",
+  "gathered_by": null,
+  "weight_kg": 15,
+  "note": "Closes one hole"
+ },
+ {
+  "id": "spare_sail",
+  "name": "Spare sail",
+  "kind": "supply",
+  "gathered_by": null,
+  "weight_kg": 14,
+  "note": ""
+ },
+ {
+  "id": "chart",
+  "name": "Signed chart",
+  "kind": "paper",
+  "gathered_by": null,
+  "weight_kg": 0.1,
+  "note": "Shows who drew it and when"
+ },
+ {
+  "id": "ship_papers",
+  "name": "Ship papers",
+  "kind": "paper",
+  "gathered_by": null,
+  "weight_kg": 0.1,
+  "note": ""
+ },
+ {
+  "id": "fake_papers",
+  "name": "Forged papers",
+  "kind": "paper",
+  "gathered_by": null,
+  "weight_kg": 0.1,
+  "note": "A careful Watch officer can spot them"
+ }
+]

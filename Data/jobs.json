@@ -1,0 +1,68 @@
+[
+ {
+  "id": "salvager",
+  "name": "Salvager",
+  "does": "Strips wrecks the falling sea has uncovered",
+  "needs_others_for": "A ship to get there and a smith to buy the iron"
+ },
+ {
+  "id": "fisher",
+  "name": "Fisher",
+  "does": "Feeds the city and sells oil and bait",
+  "needs_others_for": "Nets and hooks"
+ },
+ {
+  "id": "woodcutter",
+  "name": "Woodcutter",
+  "does": "Cuts timber, makes charcoal and tar on the islands",
+  "needs_others_for": "An axe and a ship to haul the logs"
+ },
+ {
+  "id": "shipwright",
+  "name": "Shipwright",
+  "does": "Builds and repairs hulls, masts and fittings",
+  "needs_others_for": "Planks, nails, tar and rope"
+ },
+ {
+  "id": "smith",
+  "name": "Smith",
+  "does": "Makes nails, tools, blades and guns",
+  "needs_others_for": "Salvaged iron and charcoal"
+ },
+ {
+  "id": "ropemaker",
+  "name": "Ropemaker",
+  "does": "Turns hemp into rope, sails and nets",
+  "needs_others_for": "Hemp from the terraces"
+ },
+ {
+  "id": "surgeon",
+  "name": "Surgeon",
+  "does": "Treats injuries and sickness",
+  "needs_others_for": "Clean cloth, spirits and herbs"
+ },
+ {
+  "id": "cartographer",
+  "name": "Cartographer",
+  "does": "Draws charts that go out of date as the sea drops",
+  "needs_others_for": "Crews who come back with soundings"
+ },
+ {
+  "id": "tavern",
+  "name": "Tavern keeper",
+  "does": "Runs the room where crews meet, eats and rumours included",
+  "needs_others_for": "Fish, spirits and customers"
+ },
+ {
+  "id": "watch",
+  "name": "Harbour Watch",
+  "does": "Checks cargo, posts bounties and holds suspects",
+  "needs_others_for": "Evidence, and people willing to talk"
+ },
+ {
+  "id": "smuggler",
+  "name": "Smuggler",
+  "does": "Moves banned cargo past the Watch",
+  "needs_others_for": "Fake papers and a quiet crew"
+ }
+]
